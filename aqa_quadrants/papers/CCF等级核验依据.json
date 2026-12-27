@@ -1,0 +1,111 @@
+{
+  "edition": "CCF第七版（2026-03-31发布，2026-04-09勘误）",
+  "checked_on": "2026-10-15",
+  "official_announcement": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "document_mirror": "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf",
+  "document_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+  "retrieval_note": "官方发布说明可由浏览检索读取，终端官方网页返回浏览器验证；等级逐项核对公开镜像承载的2026年CCF原始目录PDF。",
+  "rank_basis": "使用当前目录的venue等级，不声称是论文发表当年的历史等级；非CCF表示未收录或Workshop，未评级表示预印本；非质量评价。",
+  "venue_mapping": {
+    "CVPR": {
+      "filename_venue": "CVPR",
+      "ccf_level": "A",
+      "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+    },
+    "ECCV": {
+      "filename_venue": "ECCV",
+      "ccf_level": "B",
+      "basis": "人工智能 B 类会议；第七版 PDF 第58页"
+    },
+    "AAAI": {
+      "filename_venue": "AAAI",
+      "ccf_level": "A",
+      "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+    },
+    "NeurIPS": {
+      "filename_venue": "NeurIPS",
+      "ccf_level": "A",
+      "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+    },
+    "NeurIPS-Datasets-and-Benchmarks": {
+      "filename_venue": "NeurIPS",
+      "ccf_level": "A",
+      "basis": "NeurIPS正式Datasets and Benchmarks论文集，非Workshop；第七版 PDF 第57页"
+    },
+    "IJCAI": {
+      "filename_venue": "IJCAI",
+      "ccf_level": "B",
+      "basis": "按当前第七版人工智能 B 类标注；第七版 PDF 第58页；不使用旧版A类"
+    },
+    "ICML": {
+      "filename_venue": "ICML",
+      "ccf_level": "A",
+      "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+    },
+    "ACCV": {
+      "filename_venue": "ACCV",
+      "ccf_level": "C",
+      "basis": "人工智能 C 类会议；第七版 PDF 第59页"
+    },
+    "TIP": {
+      "filename_venue": "TIP",
+      "ccf_level": "A",
+      "basis": "计算机图形学与多媒体 A 类期刊；第七版 PDF 第44页"
+    },
+    "CVIU": {
+      "filename_venue": "CVIU",
+      "ccf_level": "B",
+      "basis": "人工智能 B 类期刊；第七版 PDF 第52页"
+    },
+    "The Visual Computer": {
+      "filename_venue": "TVC",
+      "ccf_level": "C",
+      "basis": "计算机图形学与多媒体 C 类期刊；第七版 PDF 第46页"
+    },
+    "IET Computer Vision": {
+      "filename_venue": "IET-CVI",
+      "ccf_level": "C",
+      "basis": "人工智能 C 类期刊；第七版 PDF 第54页"
+    },
+    "CHI": {
+      "filename_venue": "CHI",
+      "ccf_level": "A",
+      "basis": "人机交互与普适计算 A 类会议；第七版 PDF 第64页"
+    },
+    "WACV": {
+      "filename_venue": "WACV",
+      "ccf_level": "非CCF",
+      "basis": "WACV未列入当前第七版目录"
+    },
+    "Sensors": {
+      "filename_venue": "Sensors",
+      "ccf_level": "非CCF",
+      "basis": "Sensors未列入当前第七版目录"
+    },
+    "PLOS ONE": {
+      "filename_venue": "PLOS-ONE",
+      "ccf_level": "非CCF",
+      "basis": "PLOS ONE未列入当前第七版目录"
+    },
+    "CVPRW-SAUAFG": {
+      "filename_venue": "CVPRW-SAUAFG",
+      "ccf_level": "非CCF",
+      "basis": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明"
+    },
+    "CVPRW-CVsports": {
+      "filename_venue": "CVPRW-CVsports",
+      "ccf_level": "非CCF",
+      "basis": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明"
+    },
+    "arXiv": {
+      "filename_venue": "arXiv",
+      "ccf_level": "未评级",
+      "basis": "预印本，无已核实正式发表venue，暂不分配CCF等级"
+    },
+    "OpenReview-submission": {
+      "filename_venue": "OpenReview-submission",
+      "ccf_level": "待核实",
+      "basis": "投稿决定及首次公开年份未核实，不继承ICLR等级"
+    }
+  }
+}

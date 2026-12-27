@@ -1,0 +1,410 @@
+[
+  {
+    "paper_id": "fu2025qaqa",
+    "title": "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+    "candidates": []
+  },
+  {
+    "paper_id": "freitas2026vlm",
+    "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\zijie\\CVPR_Workshop_2026_Can Vision Language Models Judge Action Quality An Empirical Evaluation.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 26,
+        "sha256": "8b928aae09528536239891c311b44e5d2f0edc0cd0305210c88af084908615e7",
+        "first_page_excerpt": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation\nMiguel Monte e Freitas1,2 Rui Henriques2,3 Ricardo Rei1 Pedro Henrique Martins1\n1Sword Health 2Instituto Superior T´ecnico, Universidade de Lisboa 3INESC-ID\nmm.freitas@swordhealth.com ph.martins@swordhealth.com\nAbstract\nAction Quality Assessment (AQA) has broad applications in\nphysical therapy, sports coaching, and competitive judging.\nAlthough Vision Language Models (VLMs) hold consider-\nable promise for AQA, their actual performance in this do-\nmain remains largely uncharacterised. We present a com-\nprehensive evaluation of state-of-the-art VLMs across activ-\nity domains (e.g. fitness, figure skating, diving), tasks, rep-\nresentations, and prompting strategies. Baseline results re-\nveal that Gemini 3.1 Pro, Qwen3-VL and InternVL3.5 mod-\nels perform only marginally above random chance, and al-\nthough strategies suc"
+      }
+    ]
+  },
+  {
+    "paper_id": "openreview_med_acdtw",
+    "title": "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+    "candidates": []
+  },
+  {
+    "paper_id": "hou2025interpretable",
+    "title": "Interpretable Two-Stage Action Quality Assessment via 3D Human Pose Estimation and Dynamic Feature Alignment",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\TVC_Interpretable Two-Stage Action Quality Assessment Via 3D Human Pose Estimation and Dynamic Feature Alignment.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 16,
+        "sha256": "d19fee74310268b99bf44a0ceb340b2cd317a454ee2eefa4cdc7104fc7f1c717",
+        "first_page_excerpt": "The Visual Computer (2025) 41:11463–11478\nhttps://doi.org/10.1007/s00371-025-04101-6\nRESEARCH\nInterpretable two-stage action quality assessment via 3D human pose\nestimation and dynamic feature alignment\nShouming Hou 1 · Aoyu Xia 1 · Zixuan Lu 1 · Weibo Yang 1\nAccepted: 1 July 2025 / Published online: 17 July 2025\n© The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature 2025\nAbstract\nWith the shift towards online learning and autonomous training in physical education, Action Quality Assessment (AQA)\nhas emerged as a crucial component in creating a closed-loop learning system. Existing methods, while improving accuracy\nand reliability, often lack interpretability. This paper proposes an interpretable and reliable AQA framework comprising two\nstages. First, a Motion information Enhanced Transformer (MiE Transformer) is introduced for 3D human pose es"
+      }
+    ]
+  },
+  {
+    "paper_id": "velesaca2026diving",
+    "title": "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "xu2022finediving",
+    "title": "FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\arXiv_Fineskiing_ A Fine-Grained Benchmark for Skiing Action Quality Assessment.pdf",
+        "score": 0.6861,
+        "title_in_first_page": false,
+        "title_in_metadata": false,
+        "pages": 22,
+        "sha256": "09ab198e5d7c98edb078f2bad10bb68dfcfa90d5b076a7b7c994b6244f4e9033",
+        "first_page_excerpt": "FineSkiing: A Fine-grained Benchmark for Skiing Action Quality\nAssessment\nYongji Zhang1†, Siqi Li2†, Yue Gao2, Yu Jiang1*\n1{Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education,\nCollege of Computer Science and Technology}, Jilin University, Changchun, 130012, China.\n2{BNRist, THUIBCS, BLBCI, School of Software}, Tsinghua University, Beijing, 100084, China.\nContributing authors: zhangyongji1998@gmail.com; lisiqi19971013@gmail.com;\nkevin.gaoy@gmail.com; jiangyu2011@jlu.edu.cn;\n†These authors contributed equally to this work.\nAbstract\nAction Quality Assessment (AQA) aims to evaluate and score sports actions, which has attracted\nwidespread interest in recent years. Existing AQA methods primarily predict scores based on features\nextracted from the entire video, resulting in limited interpretability and reliability. Meanwhile, existing\nAQA datasets also lac"
+      }
+    ]
+  },
+  {
+    "paper_id": "bai2022action",
+    "title": "Action Quality Assessment with Temporal Parsing Transformer",
+    "candidates": []
+  },
+  {
+    "paper_id": "zhang2023logo",
+    "title": "LOGO: A Long-Form Video Dataset for Group Action Quality Assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "xia2023skatingmixer",
+    "title": "Skating-Mixer: Long-Term Sport Audio-Visual Modeling with Mlps",
+    "candidates": []
+  },
+  {
+    "paper_id": "xu2024fineparser",
+    "title": "FineParser: A Fine-Grained Spatio-Temporal Action Parser for Human-Centric Action Quality Assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "majeedi2024rica2",
+    "title": "RICA2: Rubric-Informed, Calibrated Assessment of Actions",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\zijie\\ECCV_2024_RICA2 Rubric-Informed, Calibrated Assessment of Actions.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 18,
+        "sha256": "7e823d8b5d6f283699f8e0b1b8a733cfb16e45373dd847b198cd07391a4e53c6",
+        "first_page_excerpt": "RICA2: Rubric-Informed, Calibrated\nAssessment of Actions\nAbrar Majeedi , Viswanatha Reddy Gajjala, Satya Sai Srinath Namburi\nGNVV , and Yin Li\nUniversity of Wisconsin-Madison, Madison Wisconsin 53706 USA\n{majeedi,vgajjala,sgnamburi,yin.li}@wisc.edu\nAbstract. The ability to quantify how well an action is carried out, also\nknown as action quality assessment (AQA), has attracted recent interest\nin the vision community. Unfortunately, prior methods often ignore the\nscore rubric used by human experts and fall short of quantifying the\nuncertainty of the model prediction. To bridge the gap, we present RICA2\n— a deep probabilistic model that integrates score rubric and accounts for\nprediction uncertainty for AQA. Central to our method lies in stochastic\nembeddings of action steps, defined on a graph structure that encodes the\nscore rubric. The embeddings spread probabilistic density in the laten"
+      }
+    ]
+  },
+  {
+    "paper_id": "zhou2024magr",
+    "title": "MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\Geodesic Distance\\2024_ECCV_MAGR - Manifold-Aligned Graph Regularization for Continual Action Quality Assessment.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 25,
+        "sha256": "94f697dd7b856fea4317d8c1a070e617701abb592e8675f673edec562c80b0bb",
+        "first_page_excerpt": "MAGR: Manifold-Aligned Graph Regularization\nfor Continual Action Quality Assessment\nKanglei Zhou1,3, Liyuan Wang2, Xingxing Zhang2, Hubert P. H. Shum3,\nFrederick W. B. Li3, Jianguo Li4, and Xiaohui Liang1,5⋆\n1 State Key Laboratory of Virtual Reality Technology and Systems, Beihang\nUniversity\n2 Department of Computer Science and Technology, Institute for AI, BNRist Center,\nTsinghua-Bosch Joint ML Center, THBI Lab, Tsinghua University\n3 Department of Computer Science, Durham University\n4 Children’s Hospital of Capital Institute of Pediatrics\n5 Zhongguancun Laboratory\nAbstract. Action Quality Assessment (AQA) evaluates diverse skills\nbut models struggle with non-stationary data. We propose Continual\nAQA(CAQA)torefinemodelsusingsparsenewdata.Featurereplaypre-\nserves memory without storing raw inputs. However, the misalignment\nbetween static old features and the dynamically changing feature m"
+      },
+      {
+        "path": "D:\\AQA-papers\\2026\\CVPR_BriMA_ Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment.pdf",
+        "score": 0.6842,
+        "title_in_first_page": false,
+        "title_in_metadata": false,
+        "pages": 16,
+        "sha256": "660f442980808c8d042dd734b96db9eb5681453c5cfa236348866f53fd31e313",
+        "first_page_excerpt": "BriMA: Bridged Modality Adaptation\nfor Multi-Modal Continual Action Quality Assessment\nKanglei Zhou1, Chang Li 1, Qingyi Pan 2, Liyuan Wang 1,†\n1 Department of Psychological and Cognitive Sciences, 2 Department of Statistics and Data Science, Tsinghua University\nAbstract\nAction Quality Assessment (AQA) aims to score how well\nan action is performed and is widely used in sports analy-\nsis, rehabilitation assessment, and human skill evaluation.\nMulti-modal AQA has recently achieved strong progress\nby leveraging complementary visual and kinematic cues,\nyet real-world deployments often suffer from non-stationary\nmodality imbalance, where certain modalities become miss-\ning or intermittently available due to sensor failures or an-\nnotation gaps. Existing continual AQA methods overlook\nthis issue and assume that all modalities remain complete\nand stable throughout training, which restricts thei"
+      }
+    ]
+  },
+  {
+    "paper_id": "dadashzadeh2024pecop",
+    "title": "PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "zhou2024cofinal",
+    "title": "Cofinal: Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment",
+    "candidates": []
+  },
+  {
+    "paper_id": "zeng2024multimodal",
+    "title": "Multimodal Action Quality Assessment",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2026\\AAAI_MCMOE_ Completing Missing Modalities with Mixture of Experts for Incomplete Multimodal Action Quality Assessment.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 15,
+        "sha256": "b94a1d7159301a5a905bf4283c2cbde2b56e2a42ff57893b6ce0047d2d32b021",
+        "first_page_excerpt": "MCMoE: Completing Missing Modalities with Mixture of Experts for\nIncomplete Multimodal Action Quality Assessment\nHuangbiao Xu1,2, Huanqi Wu1,2, Xiao Ke1,2*, Junyi Wu1,2, Rui Xu 1,2, Jinglin Xu 3\n1Fujian Provincial Key Laboratory of Networking Computing and Intelligent Information Processing, College of Computer\nand Data Science, Fuzhou University, Fuzhou 350116, China\n2Engineering Research Center of Big Data Intelligence, Ministry of Education, Fuzhou 350116, China\n3School of Intelligence Science and Technology, University of Science and Technology Beijing, Beijing 100083, China\nkex@fzu.edu.cn,{huangbiaoxu.chn, wuhuanqi135, xurui.ryan.chn, xujinglinlove}@gmail.com, junyi.wu-1@outlook.com\nAbstract\nMultimodal Action Quality Assessment (AQA) has recently\nemerged as a promising paradigm. By leveraging comple-\nmentary information across shared contextual cues, it en-\nhances the discriminative"
+      },
+      {
+        "path": "D:\\AQA-papers\\2026\\arXiv_PIDNet_ Progressive Implicit Decouple Network for Multimodal Action Quality Assessment.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 14,
+        "sha256": "9bbaf9969517a14462d3b9041c9d8ede9188b2b84f9ffabc6446d38e3678844b",
+        "first_page_excerpt": "JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2021 1\nMLCR: Multi-Level Cue Refinement for Long-Term Multimodal\nAction Quality Assessment\nQiqi Li, Pengfei Wang, Hongyu Chen, and Nenggan Zheng,Senior Member, IEEE\nAbstract—Long-term multimodal action quality assessment\n(AQA) evaluates action execution within several-minute au-\ndiovisual sequences by mining discriminative quality cues for\nscore prediction. However, existing multimodal methods uni-\nformly model entire sequences via a single temporal encoder\nfollowed by direct feature alignment or concatenation. This\ncauses critical cues easily obscured by global trends, weakened\nby modal redundancy, and distorted during one-shot score\nmapping. We reformulate long-term multimodal AQA as a\nquality cue organization problem, where score-relevant cues\nshould be progressively identified, retrieved, and accumulated\nfrom heterogeneous modaliti"
+      },
+      {
+        "path": "D:\\AQA-papers\\Training-Free\\MCMoE.pdf",
+        "score": 0.2105,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 15,
+        "sha256": "b94a1d7159301a5a905bf4283c2cbde2b56e2a42ff57893b6ce0047d2d32b021",
+        "first_page_excerpt": "MCMoE: Completing Missing Modalities with Mixture of Experts for\nIncomplete Multimodal Action Quality Assessment\nHuangbiao Xu1,2, Huanqi Wu1,2, Xiao Ke1,2*, Junyi Wu1,2, Rui Xu 1,2, Jinglin Xu 3\n1Fujian Provincial Key Laboratory of Networking Computing and Intelligent Information Processing, College of Computer\nand Data Science, Fuzhou University, Fuzhou 350116, China\n2Engineering Research Center of Big Data Intelligence, Ministry of Education, Fuzhou 350116, China\n3School of Intelligence Science and Technology, University of Science and Technology Beijing, Beijing 100083, China\nkex@fzu.edu.cn,{huangbiaoxu.chn, wuhuanqi135, xurui.ryan.chn, xujinglinlove}@gmail.com, junyi.wu-1@outlook.com\nAbstract\nMultimodal Action Quality Assessment (AQA) has recently\nemerged as a promising paradigm. By leveraging comple-\nmentary information across shared contextual cues, it en-\nhances the discriminative"
+      }
+    ]
+  },
+  {
+    "paper_id": "xu2025languageguided",
+    "title": "Language-Guided Audio-Visual Learning for Long-Term Sports Assessment",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\CVPR_Language-Guided Audio-Visual Learning for Long-Term Sports Assessment.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 11,
+        "sha256": "22fb6d96be229ed949e297109d3594ff39178366f53fa00f426f5262f77c1c98",
+        "first_page_excerpt": "Language-Guided Audio-Visual Learning for Long-Term Sports Assessment\nHuangbiao Xu1,2, Xiao Ke1,2*, Huanqi Wu1,2, Rui Xu1,2, Yuezhou Li1,2, Wenzhong Guo1,2\n1Fujian Provincial Key Laboratory of Networking Computing and Intelligent Information Processing,\nCollege of Computer and Data Science, Fuzhou University, Fuzhou 350108, China\n2Engineering Research Center of Big Data Intelligence, Ministry of Education, Fuzhou 350108, China\nkex@fzu.edu.cn,{huangbiaoxu.chn, wuhuanqi135, xurui.ryan.chn, liyuezhou.cm }@gmail.com\nAbstract\nLong-term sports assessment is a challenging task in video\nunderstanding since it requires judging complex movement\nvariations and action-music coordination. However, there\nis no direct correlation between the diverse background mu-\nsic and movements in sporting events. Previous works re-\nquire a large number of model parameters to learn potential\nassociations between ac"
+      }
+    ]
+  },
+  {
+    "paper_id": "wang2026taichi",
+    "title": "TaiChi-AQA: A Dataset and Framework for Action Quality Assessment and Visual Analysis",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\TaiChi\\TaiChi-AQA.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 19,
+        "sha256": "b101805e3e489856cbcca87aa692b83fd2b83b0caab184eabf8dd62a1d6cd747",
+        "first_page_excerpt": "IET Computer Vision\n-\nORIGINAL RESEARCH\nOPEN ACCESS\nTaiChi‐AQA: A Dataset and Framework for Action Quality\nAssessment and Visual Analysis\nDejin Wang1\n | Fengyan Lin2\n | Kexin Zhu3 | Zhide Chen2\n1College of Information Engineering, Fuzhou Polytechnic, Fuzhou, Fujian Province, China | 2College of Computer and Cyberspace Security, Fujian Normal\nUniversity, Fuzhou, Fujian Province, China | 3Department of Computer Science, Taiwan Sun Yat‐sen University, Kaohsiung, China\nCorrespondence: Dejin Wang (wdj@fvti.edu.cn)\nReceived: 9 May 2025 | Revised: 9 November 2025 | Accepted: 7 December 2025\nHandling Editor: Majid Mirmehdi\nKeywords: action quality assessment | computer vision | learning (artificial intelligence)\nABSTRACT\nAction Quality Assessment (AQA) has become an advanced technology applied in various domains. However, most existing\ndatasets focus on sports events, such as the Olympics, where"
+      }
+    ]
+  },
+  {
+    "paper_id": "xu2026moake",
+    "title": "MoAKE: Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts",
+    "candidates": []
+  },
+  {
+    "paper_id": "xu2026limssr",
+    "title": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2026\\ICML_LIMSSR_ LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 24,
+        "sha256": "9a6e3ef7d6bafbea590b312ee181627f1ecce040a7b29a1c771e01049d7c6a2c",
+        "first_page_excerpt": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under\nTraining-Time Incomplete Multimodal Observations\nHuangbiao Xu 1 2 Huanqi Wu 1 2 Xiao Ke 1 2 Yuxin Peng3\nAbstract\nReal-world multimodal learning is often hindered\nby missing modalities. While Incomplete Multi-\nmodal Learning (IML) has gained traction, ex-\nisting methods typically rely on the unrealis-\ntic assumption of full-modal availability during\ntraining to provide reconstruction supervision\nor cross-modal priors. This paper tackles the\nmore challenging setting of IML undertraining-\ntime incomplete observations, which precludes\nreliance on a “God’s eye view” of complete data.\nWe proposeLIMSSR(LLM-DrivenIncomplete\nMultimodalSequence-to-ScoreReasoning), a\nframework that reformulates this challenge as a\nconditional sequence reasoning task. LIMSSR\nleverages the semantic reasoning capabilities\nof Large Language Models viaPrompt-Guided\nCo"
+      }
+    ]
+  },
+  {
+    "paper_id": "zhao2022posefeedback",
+    "title": "3D Pose Based Feedback for Physical Exercises",
+    "candidates": []
+  },
+  {
+    "paper_id": "zhang2024narrative",
+    "title": "Narrative Action Evaluation with Prompt-Guided Multimodal Interaction",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\zijie\\CVPR_2024_Narrative Action Evaluation with Prompt-Guided Multimodal Interaction.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 10,
+        "sha256": "750646e4d01c7344b925deeb8d3c573ea2a20d785d1dd81ee825d169e87d17c9",
+        "first_page_excerpt": "Narrative Action Evaluation with Prompt-Guided Multimodal Interaction\nShiyi Zhang1,*, Sule Bai1,*, Guangyi Chen2, Lei Chen3, Jiwen Lu3, Junle Wang4, Yansong Tang1,†\n1 Shenzhen International Graduate School, Tsinghua University\n2 Carnegie Mellon University, Pittsburgh PA, USA\n3 Department of Automation, Tsinghua University 4 Tencent\n{sy-zhang23@mails.,bsl23@mails.,tang.yansong@sz.}tsinghua.edu.cn\nTask1. Action Quality Assessment     88.0 Task2. Video Captioning\nTask3. Narrative Action Evaluation (Ours)\nINPUTOUTPUT\n· · · · · ·\nINFO\nProfessionalism Language RichnessScore Action Qual. Eval. Description\nThe athlete is diving in the Olympics Game.\nThe diver executes a back rotation with an armstand and follows it up with two point zero somersaults and one point five twists in a\nfree position. It looked like she did a very good job and entered the water vertically. She managed to finish the div"
+      }
+    ]
+  },
+  {
+    "paper_id": "wang2024cprcoach",
+    "title": "CPR-Coach: Recognizing Composite Error Actions based on Single-class Training",
+    "candidates": []
+  },
+  {
+    "paper_id": "okamoto2024hierarchical",
+    "title": "Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "panchal2024qevd",
+    "title": "What to Say and When to Say it: Live Fitness Coaching as a Testbed for Situated Interaction",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\Qualitative Feedback\\NeurIPS_2024_QEVD_what-to-say-and-when-to-say-it-live-fitness-coaching-as-a-testbed-for-situated-interaction-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 30,
+        "sha256": "8019390ebd854c6d6e1c72714fdde3427e1e7a72873897a0234469a63ae8dd0e",
+        "first_page_excerpt": "What to Say and When to Say it:\nLive Fitness Coaching as a Testbed for\nSituated Interaction\nSunny Panchal1∗ Apratim Bhattacharyya1∗ Guillaume Berger1 Antoine Mercier1\nCornelius Böhm2‡ Florian Dietrichkeit‡ Reza Pourreza1 Xuanlin Li3§ Pulkit Madan1\nMingu Lee1 Mark Todorovich1 Ingo Bax1 Roland Memisevic1\n1Qualcomm AI Research† 2Aignostics GmbH 3UC San Diego\nAbstract\nVision-language models have shown impressive progress in recent years. How-\never, existing models are largely limited to turn-based interactions, where each\nturn must be stepped (i.e., prompted) by the user. Open-ended, asynchronous\ninteractions, where an AI model may proactively deliver timely responses or feed-\nback based on the unfolding situation in real-time, are an open challenge. In this\nwork, we present the Q EVD benchmark and dataset, which explores human-AI\ninteraction in the challenging, yet controlled, real-world do"
+      }
+    ]
+  },
+  {
+    "paper_id": "ashutosh2025expertaf",
+    "title": "ExpertAF: Expert Actionable Feedback from Video",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\CVPR_ExpertAF_ Expert Actionable Feedback from Video.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 18,
+        "sha256": "cf0af650338c144587b2147b95007535684c74908d1499a87c87f67266954b56",
+        "first_page_excerpt": "ExpertAF: Expert Actionable Feedback from Video\nKumar Ashutosh1,2, Tushar Nagarajan2, Georgios Pavlakos1, Kris Kitani2,3, Kristen Grauman1,2\n1 University of Texas at Austin, 2 FAIR Meta, 3 Carnegie Mellon University\nAbstract\nFeedback is essential for learning a new skill or improv-\ning one’s current skill-level. However, current methods for\nskill-assessment from video only provide scores or com-\npare demonstrations, leaving the burden of knowing what\nto do differently on the user. We introduce a novel method\nto generate actionable feedback (AF) from video of a per-\nson doing a physical activity, such as basketball or soccer.\nOur method takes a video demonstration and its accom-\npanying 3D body pose and generates (1) free-form expert\ncommentary describing what the person is doing well and\nwhat they could improve, and (2) a visual expert demonstra-\ntion that incorporates the required corre"
+      },
+      {
+        "path": "D:\\AQA-papers\\2026\\CVPR_ExpertAF_ Expert Actionable Feedback from Video.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 18,
+        "sha256": "cf0af650338c144587b2147b95007535684c74908d1499a87c87f67266954b56",
+        "first_page_excerpt": "ExpertAF: Expert Actionable Feedback from Video\nKumar Ashutosh1,2, Tushar Nagarajan2, Georgios Pavlakos1, Kris Kitani2,3, Kristen Grauman1,2\n1 University of Texas at Austin, 2 FAIR Meta, 3 Carnegie Mellon University\nAbstract\nFeedback is essential for learning a new skill or improv-\ning one’s current skill-level. However, current methods for\nskill-assessment from video only provide scores or com-\npare demonstrations, leaving the burden of knowing what\nto do differently on the user. We introduce a novel method\nto generate actionable feedback (AF) from video of a per-\nson doing a physical activity, such as basketball or soccer.\nOur method takes a video demonstration and its accom-\npanying 3D body pose and generates (1) free-form expert\ncommentary describing what the person is doing well and\nwhat they could improve, and (2) a visual expert demonstra-\ntion that incorporates the required corre"
+      },
+      {
+        "path": "D:\\AQA-papers\\zijie\\CVPR_ExpertAF_ Expert Actionable Feedback from Video.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 18,
+        "sha256": "cf0af650338c144587b2147b95007535684c74908d1499a87c87f67266954b56",
+        "first_page_excerpt": "ExpertAF: Expert Actionable Feedback from Video\nKumar Ashutosh1,2, Tushar Nagarajan2, Georgios Pavlakos1, Kris Kitani2,3, Kristen Grauman1,2\n1 University of Texas at Austin, 2 FAIR Meta, 3 Carnegie Mellon University\nAbstract\nFeedback is essential for learning a new skill or improv-\ning one’s current skill-level. However, current methods for\nskill-assessment from video only provide scores or com-\npare demonstrations, leaving the burden of knowing what\nto do differently on the user. We introduce a novel method\nto generate actionable feedback (AF) from video of a per-\nson doing a physical activity, such as basketball or soccer.\nOur method takes a video demonstration and its accom-\npanying 3D body pose and generates (1) free-form expert\ncommentary describing what the person is doing well and\nwhat they could improve, and (2) a visual expert demonstra-\ntion that incorporates the required corre"
+      }
+    ]
+  },
+  {
+    "paper_id": "ashutosh2025learninga",
+    "title": "Learning Skill-Attributes for Transferable Assessment in Video",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\NeurIPS_Learning Skill-Attributes for Transferable Assessment in Video.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 28,
+        "sha256": "dfcdd69599ea06250ce6b6352d6f5ba11fc6bad0439d1fad63b0e47bbc033b1b",
+        "first_page_excerpt": "Learning Skill-Attributes for\nTransferable Assessment in Video\nKumar Ashutosh\nUniveristy of Texas at Austin\nKristen Grauman\nUniversity of Texas at Austin\nAbstract\nSkill assessment from video entails rating the quality of a person’s physical perfor-\nmance and explaining what could be done better. Today’s models specialize for an\nindividual sport, and suffer from the high cost and scarcity of expert-level supervi-\nsion across the long tail of sports. Towards closing that gap, we explore transferable\nvideo representations for skill assessment. Our CROSSTRAINERapproach dis-\ncoversskill-attributes—such as balance, control, and hand positioning—whose\nmeaning transcends the boundaries of any given sport, then trains a multimodal\nlanguage model to generate actionable feedback for a novel video, e.g.,“lift hands\nmore to generate more power”as well as its proficiency level, e.g.,early expert.\nWe v"
+      },
+      {
+        "path": "D:\\AQA-papers\\zijie\\NeurIPS-2025-learning-skill-attributes-for-transferable-assessment-in-video-Paper-Conference.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 28,
+        "sha256": "b27fa7f9a595732d58182fba983ead621eaf389aed93d5dd94fdc45c214d1293",
+        "first_page_excerpt": "Learning Skill-Attributes for\nTransferable Assessment in Video\nKumar Ashutosh\nUniveristy of Texas at Austin\nKristen Grauman\nUniversity of Texas at Austin\nAbstract\nSkill assessment from video entails rating the quality of a person’s physical perfor-\nmance and explaining what could be done better. Today’s models specialize for an\nindividual sport, and suffer from the high cost and scarcity of expert-level supervi-\nsion across the long tail of sports. Towards closing that gap, we explore transferable\nvideo representations for skill assessment. Our CROSS TRAINER approach dis-\ncovers skill-attributes—such as balance, control, and hand positioning—whose\nmeaning transcends the boundaries of any given sport, then trains a multimodal\nlanguage model to generate actionable feedback for a novel video, e.g., “lift hands\nmore to generate more power” as well as its proficiency level, e.g., early expert"
+      }
+    ]
+  },
+  {
+    "paper_id": "li2026techcoach",
+    "title": "TechCoach: Towards Technical-Point-Aware Descriptive Action Coaching",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2026\\AAAI_TechCoach_ Towards Technical-Point-Aware Descriptive Action Coaching.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": false,
+        "pages": 21,
+        "sha256": "09a622498292ffacb01adda0193ca6c3dbbb09a0051bc272e9878a3fb4e83d73",
+        "first_page_excerpt": "TechCoach: Towards Technical-Point-Aware Descriptive Action Coaching\nYuan-Ming Li1,∗ An-Lan Wang1,∗ Kun-Yu Lin1 Yu-Ming Tang1 Ling-An Zeng1\nJian-Fang Hu1 Wei-Shi Zheng1,†\n1iSEE, Sun Yat-sen University\n{liym266, wanganlan }@mail2.sysu.edu.cn; wszheng@ieee.org\nAbstract\nTo guide a learner in mastering action skills, it is cru-\ncial for a coach to 1) reason through the learner’s action\nexecution and technical points (TechPoints), and 2) pro-\nvide detailed, comprehensible feedback on what is done\nwell and what can be improved. However, existing score-\nbased action assessment methods are still far from reach-\ning this practical scenario. To bridge this gap, we in-\nvestigate a new task termed Descriptive Action Coaching\n(DescCoach) which requires the model to provide detailed\ncommentary on what is done well and what can be im-\nproved beyond a simple quality score for action execution.\nTo this e"
+      }
+    ]
+  },
+  {
+    "paper_id": "bianchi2026profvlm",
+    "title": "ProfVLM: A lightweight video-language model for multi-view proficiency estimation",
+    "candidates": []
+  },
+  {
+    "paper_id": "qi2025explainable",
+    "title": "Explainable Action Form Assessment by Exploiting Multimodal Chain-Of-Thoughts Reasoning",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2025\\arXiv_Explainable Action Form Assessment by Exploiting Multimodal Chain-Of-Thoughts Reasoning.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 14,
+        "sha256": "593393dca758804e341606066e010099d82cc88ca2fb377ddfe8fa8bf4b09d04",
+        "first_page_excerpt": "1\nExplainable Action Form Assessment by Exploiting\nMultimodal Chain-of-Thoughts Reasoning\nMengshi Qi,Member, IEEE,Yeteng Wu, Wulian Yun, Xianlin Zhang, Huadong Ma,Fellow, IEEE\nAbstract—Evaluating whether human action is standard or\nnot and providing reasonable feedback to improve action\nstandardization is very crucial but challenging in real-world\nscenarios. However, current video understanding methods are\nmainly concerned with what and where the action is, which\nis unable to meet the requirements. Meanwhile, most of the\nexisting datasets lack the labels indicating the degree of action\nstandardization, and the action quality assessment datasets lack\nexplainability and detailed feedback. Therefore, we define a new\nHuman Action Form Assessment (AFA) task, and introduce a\nnew diverse datasetCoT-AF A, which contains a large scale of\nfitness and martial arts videos with multi-level annotation"
+      }
+    ]
+  },
+  {
+    "paper_id": "ji2026biocoach",
+    "title": "From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\2026\\CVPR_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 10,
+        "sha256": "4620fde545a108dcceb4621464813fcc1caebc0a10fa3d167d5d1904a09cbbd0",
+        "first_page_excerpt": "From 3D Pose to Prose: Biomechanics-Grounded Vision–Language Coaching\nYuyang Ji1 Yixuan Shen1 Shengjie Zhu2 Yu Kong2 Feng Liu1B\n1 Department of Computer Science, Drexel University\n2 Department of Computer Science and Engineering, Michigan State University\nLLM\nVision\nModule\n3D Skeletal Kinematics\n.........\nExercise example: Jumping Jack\nVisual Stream\n0s 30s\n... ......\nStreaming \nvideo\nVision\nModule\nBiomechanics\nModule\nLLM\nLooking good\nPay attention to the\nrange of motion in\nyour arms\nMove your arms\nand legs together\nPay attention to the\nrange of motion in\nyour arms\nLand softly; keep\nknees tracking toe;\narms overhead >\n160 degree\nRaise arms to at least\n160–170° shoulder\nflexion; keep elbows\n<15° bend\nMaintain hip–knee–\nankle alignment\nwithin 5° during\nlanding\nLeft–right arm\nelevation mismatch\n>15°, synchronize\nshoulder flexion\nExisting VLM methods\nBioCoach (Ours)\n...\n...\nFigure 1. Comparis"
+      },
+      {
+        "path": "D:\\AQA-papers\\Qualitative Feedback\\From 3D Pose to Prose.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 15,
+        "sha256": "e784e9a8de6006eebeef5d296e6c5653c628fbc2ec847aed552ef7f8c3873e4d",
+        "first_page_excerpt": "From 3D Pose to Prose: Biomechanics-Grounded Vision–Language Coaching\nYuyang Ji1 Yixuan Shen1 Shengjie Zhu2 Yu Kong2 Feng Liu1B\n1 Department of Computer Science, Drexel University\n2 Department of Computer Science and Engineering, Michigan State University\nLLM\nVision\nModule\n3D Skeletal Kinematics\n.........\nExercise example: Jumping Jack\nVisual Stream\n0s 30s\n... ......\nStreaming \nvideo\nVision\nModule\nBiomechanics\nModule\nLLM\nLooking good\nPay attention to the\nrange of motion in\nyour arms\nMove your arms\nand legs together\nPay attention to the\nrange of motion in\nyour arms\nLand softly; keep\nknees tracking toe;\narms overhead >\n160 degree\nRaise arms to at least\n160–170° shoulder\nflexion; keep elbows\n<15° bend\nMaintain hip–knee–\nankle alignment\nwithin 5° during\nlanding\nLeft–right arm\nelevation mismatch\n>15°, synchronize\nshoulder flexion\nExisting VLM methods\nBioCoach (Ours)\n...\n...\nFigure 1. Comparis"
+      }
+    ]
+  },
+  {
+    "paper_id": "rai2026learning",
+    "title": "Learning Consistent Temporal Grounding Between Related Tasks in Sports Coaching",
+    "candidates": []
+  },
+  {
+    "paper_id": "dong2026botfeedback",
+    "title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+    "candidates": []
+  },
+  {
+    "paper_id": "agentcoach2026",
+    "title": "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+    "candidates": []
+  },
+  {
+    "paper_id": "xing2025llmfms",
+    "title": "LLM-FMS: A fine-grained dataset for Functional Movement Screen action quality assessment",
+    "candidates": []
+  },
+  {
+    "paper_id": "zheng2026fitaqa",
+    "title": "{FitAQA}: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+    "candidates": [
+      {
+        "path": "D:\\AQA-papers\\zijie\\arxiv_2026_FitAQA：A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models.pdf",
+        "score": 1.0,
+        "title_in_first_page": true,
+        "title_in_metadata": true,
+        "pages": 23,
+        "sha256": "efd6b9739b6d1159da89ef121d0c9775e61e3906fdadc0c6f3bbf56324b9fdb3",
+        "first_page_excerpt": "FitAQA: A Benchmark of Fitness Action Quality Assessment\nfor Multimodal Large Language Models\nKaili Zheng1∗, Kaiwen Wang1∗, Xun Zhu1, Qingyuan Yang2, Chenyi Guo1†, Ji Wu1, 3, 4†\n1Department of Electronic Engineering, Tsinghua University\n2Xinjiang Region Sports Science Research Center\n3College of AI, Tsinghua University\n4Beijing National Research Center for Information Science and Technology\n{guochy, wuji_ee}@mail.tsinghua.edu.cn\nAbstract\nFitness Action Quality Assessment (AQA) is important for\nintelligent sports training, yet the capabilities of Multimodal\nLarge Language Models (MLLMs) in this setting remain un-\nderexplored. Existing benchmarks rely on action-specific an-\nnotationschemesandfocusprimarilyonfinalassessmentout-\nputs, offering limited insight into how models assess exercise\nquality. We introduceFitAQA, a systematic benchmark for\nevaluating MLLMs in fitness AQA, containing 2,"
+      }
+    ]
+  }
+]

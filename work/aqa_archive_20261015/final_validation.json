@@ -1,0 +1,33 @@
+{
+  "checked_on": "2026-10-15",
+  "unique_requested": 35,
+  "configuration_requested": 38,
+  "unique_available": 34,
+  "reused_unique": 15,
+  "downloaded_unique": 19,
+  "unresolved_unique": 1,
+  "archived_pdf_copies": 37,
+  "intentional_cross_quadrant_duplicate_groups": 3,
+  "quadrants": {
+    "Q1": {
+      "requested": 5,
+      "pdfs": 4
+    },
+    "Q2": {
+      "requested": 15,
+      "pdfs": 15
+    },
+    "Q3": {
+      "requested": 13,
+      "pdfs": 13
+    },
+    "Q4": {
+      "requested": 5,
+      "pdfs": 5
+    }
+  },
+  "all_pdf_headers_valid": true,
+  "all_pdfs_parseable": true,
+  "all_first_page_titles_match": true,
+  "all_copy_hashes_match": true
+}

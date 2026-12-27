@@ -1,0 +1,179 @@
+{
+  "title": "Q4论文归档",
+  "report_source": "D:\\AQA-papers\\aqa_quadrants\\review_zh.md",
+  "ccf_edition": "CCF第七版（2026-03-31发布，2026-04-09勘误）",
+  "ccf_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "ccf_checked_at": "2026-10-15",
+  "papers": [
+    {
+      "paper_id": "freitas2026vlm",
+      "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+      "year": 2026,
+      "venue": "CVPRW-SAUAFG",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), SAUAFG workshop",
+      "publication_status": "published_workshop",
+      "publication_date": "2026",
+      "doi": "",
+      "pdf_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+        "https://arxiv.org/pdf/2604.08294"
+      ],
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+        "https://sauafg-workshop.github.io/",
+        "https://web.ist.utl.pt/rmch/research/publications",
+        "https://arxiv.org/abs/2604.08294"
+      ],
+      "notes": "正式CVPRW/SAUAFG 2026论文；复用本地公开版本。评分/排名配置归Q1，错误诊断配置归Q4。Workshop不继承CVPR主会等级。",
+      "ccf_level": "非CCF",
+      "ccf_note": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明",
+      "aliases": [
+        "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+        "Off-the-shelf VLM error diagnosis"
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+      "url": "",
+      "quadrants": [
+        "Q1",
+        "Q4"
+      ],
+      "original_title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+      "original_year": "2026",
+      "original_venue": "CVPR Workshops / SAUAFG",
+      "original_publication_status": "published_workshop"
+    },
+    {
+      "paper_id": "dong2026botfeedback",
+      "title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2610.06972v1",
+      "publication_status": "preprint",
+      "publication_date": "2026-10-03",
+      "doi": "10.48550/arXiv.2610.06972",
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2610.06972"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2610.06972"
+      ],
+      "notes": "arXiv预印本，2026-10-03首稿；Q3为可选微调配置，Q4为零样本主配置，跨目录各存一份。",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "aliases": [
+        "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+        "BoT-Feedback (zero-shot)"
+      ],
+      "source_url": "https://arxiv.org/abs/2610.06972",
+      "url": "",
+      "quadrants": [
+        "Q3",
+        "Q4"
+      ],
+      "original_title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+      "original_year": "2026",
+      "original_venue": "arXiv:2610.06972v1",
+      "original_publication_status": "preprint"
+    },
+    {
+      "paper_id": "agentcoach2026",
+      "title": "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+      "year": 2026,
+      "venue": "CHI",
+      "venue_full": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), 21 pages",
+      "publication_status": "published",
+      "publication_date": "2026-04-13",
+      "doi": "10.1145/3772318.3791652",
+      "pdf_urls": [
+        "https://dl.acm.org/doi/pdf/10.1145/3772318.3791652",
+        "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf"
+      ],
+      "source_urls": [
+        "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf",
+        "https://doi.org/10.1145/3772318.3791652",
+        "https://programs.sigchi.org/chi/2026/authors/218553"
+      ],
+      "notes": "作者公开PDF可完整访问（21页）；首页明确CHI ’26 Barcelona、2026版权、CC BY 4.0、DOI及完整ACM Reference Format，会议日期2026-04-13至17。SIGCHI官方program亦列出该正式paper。ACM页面浏览工具返回403，可使用作者公开同一正式版本PDF。2026-04-13在线日期另由ACM官方页面的cited-by元数据核实。",
+      "ccf_level": "A",
+      "ccf_note": "人机交互与普适计算 A 类会议；第七版 PDF 第64页",
+      "aliases": [
+        "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+        "AgentCoach"
+      ],
+      "source_url": "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf",
+      "url": "",
+      "quadrants": [
+        "Q4"
+      ],
+      "original_title": "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+      "original_year": "2026",
+      "original_venue": "CHI",
+      "original_publication_status": "published"
+    },
+    {
+      "paper_id": "xing2025llmfms",
+      "title": "LLM-FMS: A fine-grained dataset for functional movement screen action quality assessment",
+      "year": 2025,
+      "venue": "PLOS-ONE",
+      "venue_full": "PLOS ONE 20(3):e0313707",
+      "publication_status": "published",
+      "publication_date": "2025-03-11",
+      "doi": "10.1371/journal.pone.0313707",
+      "pdf_urls": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0313707&type=printable"
+      ],
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313707",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896072/"
+      ],
+      "notes": "PLOS出版社页面与官方printable PDF第一页均核实标题、作者、DOI、卷期和2025-03-11发表日期；PDF 16页，CC BY开放获取。出版社canonical title将functional movement screen写为小写，采用该正式标题。",
+      "ccf_level": "非CCF",
+      "ccf_note": "PLOS ONE未列入当前第七版目录",
+      "aliases": [
+        "LLM-FMS: A fine-grained dataset for Functional Movement Screen action quality assessment",
+        "LLM-FMS"
+      ],
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313707",
+      "url": "",
+      "quadrants": [
+        "Q4"
+      ],
+      "original_title": "LLM-FMS: A fine-grained dataset for Functional Movement Screen action quality assessment",
+      "original_year": "2025",
+      "original_venue": "PLOS ONE 20(3):e0313707",
+      "original_publication_status": "published"
+    },
+    {
+      "paper_id": "zheng2026fitaqa",
+      "title": "FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2608.08736v2",
+      "publication_status": "preprint",
+      "publication_date": "2026-08-09",
+      "doi": "10.48550/arXiv.2608.08736",
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2608.08736"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2608.08736"
+      ],
+      "notes": "arXiv预印本，2026-08-09首稿；复用本地已有公开版本，并非声明已更新到官网最新修订版。",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "aliases": [
+        "{FitAQA}: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+        "FitAQA (off-the-shelf judgement)"
+      ],
+      "source_url": "https://arxiv.org/abs/2608.08736",
+      "url": "",
+      "quadrants": [
+        "Q4"
+      ],
+      "original_title": "{FitAQA}: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+      "original_year": "2026",
+      "original_venue": "arXiv:2608.08736v1",
+      "original_publication_status": "preprint"
+    }
+  ]
+}

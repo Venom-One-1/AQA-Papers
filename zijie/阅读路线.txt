@@ -1,0 +1,4 @@
+如果只看“下一步最应该精读的论文”，我建议顺序就是 
+NAE → ExpertAF → CrossTrainer → TechCoach → FitAQA → Can VLMs Judge Action Quality?；
+RICA² 和 TaiChi-AQA 用来搭你的 quantitative/rubric 侧。
+这个组合基本就能把你的新工作的 scientific position 定下来。

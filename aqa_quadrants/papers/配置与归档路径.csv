@@ -1,0 +1,39 @@
+﻿paper_id,quadrant,variant,short_name,pdf_path,status
+fu2025qaqa,Q1,main,QAQA / Anomaly-Aware DTW,Q1_无任务专用训练_评分排名/2025_Sensors_非CCF_Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education.pdf,downloaded
+freitas2026vlm,Q1,score_and_ranking,Off-the-shelf VLM scoring,Q1_无任务专用训练_评分排名/2026_CVPRW-SAUAFG_非CCF_Can Vision Language Models Judge Action Quality_ An Empirical Evaluation.pdf,reused
+freitas2026vlm,Q4,error_diagnosis,Off-the-shelf VLM error diagnosis,Q4_无任务专用训练_诊断反馈/2026_CVPRW-SAUAFG_非CCF_Can Vision Language Models Judge Action Quality_ An Empirical Evaluation.pdf,reused
+openreview_med_acdtw,Q1,main,MED-ACDTW,,unresolved
+hou2025interpretable,Q1,main,Two-stage 3D + DTW (Hou et al.),Q1_无任务专用训练_评分排名/2025_TVC_C_Interpretable two-stage action quality assessment via 3D human pose estimation and dynamic feature alignment.pdf,reused
+velesaca2026diving,Q1,direct_vlm_baseline,Olympic Diving VLM (direct scores),Q1_无任务专用训练_评分排名/2026_arXiv_未评级_Can Vision-Language Models Judge Olympic Diving_ From Reasoning to Scores in Zero-Shot Action Quality Assessment.pdf,downloaded
+velesaca2026diving,Q2,ensemble_regression,Olympic Diving VLM (ensemble regression),Q2_有任务专用训练_评分排名/2026_arXiv_未评级_Can Vision-Language Models Judge Olympic Diving_ From Reasoning to Scores in Zero-Shot Action Quality Assessment.pdf,downloaded
+xu2022finediving,Q2,main,TSA (FineDiving),Q2_有任务专用训练_评分排名/2022_CVPR_A_FineDiving - A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment.pdf,downloaded
+bai2022action,Q2,main,TPT,Q2_有任务专用训练_评分排名/2022_ECCV_B_Action Quality Assessment with Temporal Parsing Transformer.pdf,downloaded
+zhang2023logo,Q2,main,GOAT (LOGO),Q2_有任务专用训练_评分排名/2023_CVPR_A_LOGO - A Long-Form Video Dataset for Group Action Quality Assessment.pdf,downloaded
+xia2023skatingmixer,Q2,main,Skating-Mixer,Q2_有任务专用训练_评分排名/2023_AAAI_A_Skating-Mixer - Long-Term Sport Audio-Visual Modeling with MLPs.pdf,downloaded
+xu2024fineparser,Q2,main,FineParser,Q2_有任务专用训练_评分排名/2024_CVPR_A_FineParser - A Fine-grained Spatio-temporal Action Parser for Human-centric Action Quality Assessment.pdf,downloaded
+majeedi2024rica2,Q2,main,RICA2,"Q2_有任务专用训练_评分排名/2024_ECCV_B_RICA2 - Rubric-Informed, Calibrated Assessment of Actions.pdf",reused
+zhou2024magr,Q2,main,MAGR,Q2_有任务专用训练_评分排名/2024_ECCV_B_MAGR - Manifold-Aligned Graph Regularization for Continual Action Quality Assessment.pdf,reused
+dadashzadeh2024pecop,Q2,main,PECoP,Q2_有任务专用训练_评分排名/2024_WACV_非CCF_PECoP - Parameter Efficient Continual Pretraining for Action Quality Assessment.pdf,downloaded
+zhou2024cofinal,Q2,main,CoFInAl,Q2_有任务专用训练_评分排名/2024_IJCAI_B_CoFInAl - Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment.pdf,downloaded
+zeng2024multimodal,Q2,main,PAMFN,Q2_有任务专用训练_评分排名/2024_TIP_A_Multimodal Action Quality Assessment.pdf,downloaded
+xu2025languageguided,Q2,main,LAV,Q2_有任务专用训练_评分排名/2025_CVPR_A_Language-Guided Audio-Visual Learning for Long-Term Sports Assessment.pdf,reused
+wang2026taichi,Q2,main,TaiChi-AQA / attention-gMLP-DAE,Q2_有任务专用训练_评分排名/2026_IET-CVI_C_TaiChi-AQA - A Dataset and Framework for Action Quality Assessment and Visual Analysis.pdf,reused
+xu2026moake,Q2,main,MoAKE,Q2_有任务专用训练_评分排名/2026_ECCV_B_MoAKE - Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts.pdf,downloaded
+xu2026limssr,Q2,main,LIMSSR,Q2_有任务专用训练_评分排名/2026_ICML_A_LIMSSR - LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations.pdf,reused
+zhao2022posefeedback,Q3,main,3D Pose Based Feedback,Q3_有任务专用训练_诊断反馈/2023_ACCV_C_3D Pose Based Feedback for Physical Exercises.pdf,downloaded
+zhang2024narrative,Q3,main,NAE,Q3_有任务专用训练_诊断反馈/2024_CVPR_A_Narrative Action Evaluation with Prompt-Guided Multimodal Interaction.pdf,reused
+wang2024cprcoach,Q3,main,ImagineNet (CPR-Coach),Q3_有任务专用训练_诊断反馈/2024_CVPR_A_CPR-Coach - Recognizing Composite Error Actions based on Single-class Training.pdf,downloaded
+okamoto2024hierarchical,Q3,main,NS-AQA,Q3_有任务专用训练_诊断反馈/2024_CVPRW-CVsports_非CCF_Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment.pdf,downloaded
+panchal2024qevd,Q3,main,Stream-VLM (QEVD),Q3_有任务专用训练_诊断反馈/2024_NeurIPS_A_What to Say and When to Say it - Live Fitness Coaching as a Testbed for Situated Interaction.pdf,reused
+ashutosh2025expertaf,Q3,main,ExpertAF,Q3_有任务专用训练_诊断反馈/2025_CVPR_A_ExpertAF - Expert Actionable Feedback from Video.pdf,reused
+ashutosh2025learninga,Q3,main,CrossTrainer,Q3_有任务专用训练_诊断反馈/2025_NeurIPS_A_Learning Skill-Attributes for Transferable Assessment in Video.pdf,reused
+li2026techcoach,Q3,main,TechCoach,Q3_有任务专用训练_诊断反馈/2026_AAAI_A_TechCoach - Towards Technical-Point-Aware Descriptive Action Coaching.pdf,reused
+bianchi2026profvlm,Q3,main,ProfVLM,Q3_有任务专用训练_诊断反馈/2026_CVIU_B_ProfVLM - A lightweight video-language model for multi-view proficiency estimation.pdf,downloaded
+qi2025explainable,Q3,main,EFA / CoT-AFA,Q3_有任务专用训练_诊断反馈/2026_TIP_A_Explainable Action Form Assessment by Exploiting Multimodal Chain-of-Thoughts Reasoning.pdf,reused
+ji2026biocoach,Q3,main,BioCoach,Q3_有任务专用训练_诊断反馈/2026_CVPR_A_From 3D Pose to Prose - Biomechanics-Grounded Vision-Language Coaching.pdf,reused
+rai2026learning,Q3,main,Consistent Temporal Grounding,Q3_有任务专用训练_诊断反馈/2026_ECCV_B_Learning Consistent Temporal Grounding Between Related Tasks in Sports Coaching.pdf,downloaded
+dong2026botfeedback,Q3,fine_tuned_variant,BoT-Feedback (fine-tuned variant),Q3_有任务专用训练_诊断反馈/2026_arXiv_未评级_BoT-Feedback - Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback.pdf,downloaded
+dong2026botfeedback,Q4,zero_shot_main,BoT-Feedback (zero-shot),Q4_无任务专用训练_诊断反馈/2026_arXiv_未评级_BoT-Feedback - Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback.pdf,downloaded
+agentcoach2026,Q4,main,AgentCoach,Q4_无任务专用训练_诊断反馈/2026_CHI_A_AgentCoach - LLM-Based Adaptive Coaching Feedback for Motor Skill Learning.pdf,downloaded
+xing2025llmfms,Q4,main,LLM-FMS,Q4_无任务专用训练_诊断反馈/2025_PLOS-ONE_非CCF_LLM-FMS - A fine-grained dataset for functional movement screen action quality assessment.pdf,downloaded
+zheng2026fitaqa,Q4,main,FitAQA (off-the-shelf judgement),Q4_无任务专用训练_诊断反馈/2026_arXiv_未评级_FitAQA - A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models.pdf,reused

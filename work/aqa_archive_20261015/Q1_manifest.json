@@ -1,0 +1,180 @@
+{
+  "title": "Q1论文归档",
+  "report_source": "D:\\AQA-papers\\aqa_quadrants\\review_zh.md",
+  "ccf_edition": "CCF第七版（2026-03-31发布，2026-04-09勘误）",
+  "ccf_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "ccf_checked_at": "2026-10-15",
+  "papers": [
+    {
+      "paper_id": "fu2025qaqa",
+      "title": "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+      "year": 2025,
+      "venue": "Sensors",
+      "venue_full": "Sensors 25(23):7160",
+      "publication_status": "published",
+      "publication_date": "2025-11-24",
+      "doi": "10.3390/s25237160",
+      "pdf_urls": [
+        "https://www.mdpi.com/1424-8220/25/23/7160/pdf",
+        "https://mdpi-res.com/d_attachment/sensors/sensors-25-07160/article_deploy/sensors-25-07160.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/pdf/sensors-25-07160.pdf"
+      ],
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/",
+        "https://www.mdpi.com/1424-8220/25/23/7160",
+        "https://github.com/waHAHJIAHAO/QAQA"
+      ],
+      "notes": "正式Sensors开放获取版；2025-11-24发表，已从MDPI官方静态CDN取得20页PDF。",
+      "ccf_level": "非CCF",
+      "ccf_note": "Sensors未列入当前第七版目录",
+      "aliases": [
+        "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+        "QAQA / Anomaly-Aware DTW"
+      ],
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/",
+      "url": "",
+      "quadrants": [
+        "Q1"
+      ],
+      "original_title": "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+      "original_year": "2025",
+      "original_venue": "Sensors 25(23):7160",
+      "original_publication_status": "published"
+    },
+    {
+      "paper_id": "freitas2026vlm",
+      "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+      "year": 2026,
+      "venue": "CVPRW-SAUAFG",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), SAUAFG workshop",
+      "publication_status": "published_workshop",
+      "publication_date": "2026",
+      "doi": "",
+      "pdf_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+        "https://arxiv.org/pdf/2604.08294"
+      ],
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+        "https://sauafg-workshop.github.io/",
+        "https://web.ist.utl.pt/rmch/research/publications",
+        "https://arxiv.org/abs/2604.08294"
+      ],
+      "notes": "正式CVPRW/SAUAFG 2026论文；复用本地公开版本。评分/排名配置归Q1，错误诊断配置归Q4。Workshop不继承CVPR主会等级。",
+      "ccf_level": "非CCF",
+      "ccf_note": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明",
+      "aliases": [
+        "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+        "Off-the-shelf VLM error diagnosis"
+      ],
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+      "url": "",
+      "quadrants": [
+        "Q1",
+        "Q4"
+      ],
+      "original_title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+      "original_year": "2026",
+      "original_venue": "CVPR Workshops / SAUAFG",
+      "original_publication_status": "published_workshop"
+    },
+    {
+      "paper_id": "openreview_med_acdtw",
+      "title": "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+      "year": 2026,
+      "venue": "OpenReview-submission",
+      "venue_full": "OpenReview manuscript submitted to ICLR 2026; final decision unverified",
+      "publication_status": "submission_decision_unverified",
+      "publication_date": null,
+      "doi": "",
+      "pdf_urls": [
+        "https://openreview.net/pdf?id=SB4LrFt5Zu"
+      ],
+      "source_urls": [
+        "https://openreview.net/pdf?id=SB4LrFt5Zu",
+        "https://openreview.net/forum?id=SB4LrFt5Zu",
+        "https://openreview.net/pdf/061d45c5db0c11ad5dd49cd9a1afa6482d4a9aed.pdf",
+        "https://arxiv.org/abs/2410.14161"
+      ],
+      "notes": "搜索索引仍可见官方PDF首页标题、Anonymous authors、Under review as a conference paper at ICLR 2026和MED-ACDTW摘要。2026为原清单中的投稿周期标签；首次投稿的日历年份/日期与最终决定均未核实，不能写成ICLR正式发表。论坛返回浏览器验证；标准公开API https://api2.openreview.net/notes?id=SB4LrFt5Zu 返回HTTP403；索引中的hash PDF无法直接获取。未绕过访问控制。下载若仍失败，应列入未获取项，不以相近标题论文替代。 另有高度相关旧稿 Unlabeled Action Quality Assessment Based on Multi-dimensional Adaptive Constrained Dynamic Time Warping (arXiv:2410.14161，v1 2024-10-18，v2 2024-10-27)，作者Renguang Chen等，MED-ACDTW/BGym和Table4、Table5各数值与OpenReview索引一致；本地2024目录已存28页v1。arXiv当前仍为旧标题，未显式确认两稿版本关系，因此仅作相关可读旧稿链接，不将其当作目标投稿PDF成功下载，亦不以新标题重命名旧稿。 OpenReview公开PDF端点HTTP403，论坛要求浏览器验证；公开API亦403，未找到可核实的目标稿合法替代下载源。",
+      "ccf_level": "待核实",
+      "ccf_note": "投稿决定及首次公开年份未核实，不继承ICLR等级",
+      "aliases": [
+        "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+        "MED-ACDTW"
+      ],
+      "source_url": "https://openreview.net/pdf?id=SB4LrFt5Zu",
+      "url": "",
+      "quadrants": [
+        "Q1"
+      ],
+      "original_title": "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+      "original_year": "2026 manuscript",
+      "original_venue": "OpenReview / ICLR 2026 submission",
+      "original_publication_status": "submission_decision_unverified"
+    },
+    {
+      "paper_id": "hou2025interpretable",
+      "title": "Interpretable two-stage action quality assessment via 3D human pose estimation and dynamic feature alignment",
+      "year": 2025,
+      "venue": "TVC",
+      "venue_full": "The Visual Computer 41:11463–11478",
+      "publication_status": "published",
+      "publication_date": "2025-07-17",
+      "doi": "10.1007/s00371-025-04101-6",
+      "pdf_urls": [],
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s00371-025-04101-6"
+      ],
+      "notes": "正式The Visual Computer 2025版，2025-07-17在线，41:11463–11478；复用用户已有16页PDF。原分类仅对质量评估阶段作条件归类。",
+      "ccf_level": "C",
+      "ccf_note": "计算机图形学与多媒体 C 类期刊；第七版 PDF 第46页",
+      "aliases": [
+        "Interpretable Two-Stage Action Quality Assessment via 3D Human Pose Estimation and Dynamic Feature Alignment",
+        "Two-stage 3D + DTW (Hou et al.)"
+      ],
+      "source_url": "https://link.springer.com/article/10.1007/s00371-025-04101-6",
+      "url": "",
+      "quadrants": [
+        "Q1"
+      ],
+      "original_title": "Interpretable Two-Stage Action Quality Assessment via 3D Human Pose Estimation and Dynamic Feature Alignment",
+      "original_year": "2025",
+      "original_venue": "The Visual Computer",
+      "original_publication_status": "published"
+    },
+    {
+      "paper_id": "velesaca2026diving",
+      "title": "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2609.19354v1",
+      "publication_status": "preprint",
+      "publication_date": "2026-09-16",
+      "doi": "10.48550/arXiv.2609.19354",
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2609.19354"
+      ],
+      "source_urls": [
+        "https://arxiv.org/abs/2609.19354"
+      ],
+      "notes": "arXiv预印本，2026-09-16首稿；原始VLM直接评分与另行拟合的集成回归分别归Q1/Q2，不等同于全流程训练自由。",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "aliases": [
+        "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+        "Olympic Diving VLM (ensemble regression)"
+      ],
+      "source_url": "https://arxiv.org/abs/2609.19354",
+      "url": "",
+      "quadrants": [
+        "Q1",
+        "Q2"
+      ],
+      "original_title": "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+      "original_year": "2026",
+      "original_venue": "arXiv:2609.19354",
+      "original_publication_status": "preprint"
+    }
+  ]
+}

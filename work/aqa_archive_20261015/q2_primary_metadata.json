@@ -1,0 +1,371 @@
+[
+  {
+    "paper_id": "xu2022finediving",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.html",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "citation_title": "FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment",
+      "citation_author": "Lu, Jiwen",
+      "citation_publication_date": "2022",
+      "citation_conference_title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "citation_firstpage": "2949",
+      "citation_lastpage": "2958",
+      "citation_pdf_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.pdf"
+    },
+    "links": [
+      [
+        "https://cvpr2022.thecvf.com/",
+        ""
+      ],
+      [
+        "https://www.thecvf.com/",
+        ""
+      ],
+      [
+        "https://cvpr2022.thecvf.com/",
+        "CVPR 2022"
+      ],
+      [
+        "/menu",
+        "open access"
+      ],
+      [
+        "https://www.thecvf.com/",
+        "Computer Vision Foundation."
+      ],
+      [
+        "/content/CVPR2022/papers/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.pdf",
+        "pdf"
+      ],
+      [
+        "/content/CVPR2022/supplemental/Xu_FineDiving_A_Fine-Grained_CVPR_2022_supplemental.pdf",
+        "supp"
+      ],
+      [
+        "http://arxiv.org/abs/2204.03646",
+        "arXiv"
+      ]
+    ]
+  },
+  {
+    "paper_id": "zhang2023logo",
+    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.html",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "citation_title": "LOGO: A Long-Form Video Dataset for Group Action Quality Assessment",
+      "citation_author": "Tang, Yansong",
+      "citation_publication_date": "2023",
+      "citation_conference_title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "citation_firstpage": "2405",
+      "citation_lastpage": "2414",
+      "citation_pdf_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.pdf"
+    },
+    "links": [
+      [
+        "https://cvpr2023.thecvf.com/",
+        ""
+      ],
+      [
+        "https://www.thecvf.com/",
+        ""
+      ],
+      [
+        "https://cvpr2023.thecvf.com/",
+        "CVPR 2023"
+      ],
+      [
+        "/menu",
+        "open access"
+      ],
+      [
+        "https://www.thecvf.com/",
+        "Computer Vision Foundation."
+      ],
+      [
+        "/content/CVPR2023/papers/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.pdf",
+        "pdf"
+      ],
+      [
+        "/content/CVPR2023/supplemental/Zhang_LOGO_A_Long-Form_CVPR_2023_supplemental.zip",
+        "supp"
+      ]
+    ]
+  },
+  {
+    "paper_id": "xu2024fineparser",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_Assessment_CVPR_2024_paper.html",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "paper_id": "dadashzadeh2024pecop",
+    "url": "https://openaccess.thecvf.com/content/WACV2024/html/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.html",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "citation_title": "PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment",
+      "citation_author": "Mirmehdi, Majid",
+      "citation_publication_date": "2024",
+      "citation_conference_title": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+      "citation_firstpage": "42",
+      "citation_lastpage": "52",
+      "citation_pdf_url": "https://openaccess.thecvf.com/content/WACV2024/papers/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.pdf"
+    },
+    "links": [
+      [
+        "https://wacv2024.thecvf.com/",
+        ""
+      ],
+      [
+        "https://www.thecvf.com/",
+        ""
+      ],
+      [
+        "https://wacv2024.thecvf.com/",
+        "WACV 2024"
+      ],
+      [
+        "/menu",
+        "open access"
+      ],
+      [
+        "https://www.thecvf.com/",
+        "Computer Vision Foundation."
+      ],
+      [
+        "/content/WACV2024/papers/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.pdf",
+        "pdf"
+      ],
+      [
+        "/content/WACV2024/supplemental/Dadashzadeh_PECoP_Parameter_Efficient_WACV_2024_supplemental.pdf",
+        "supp"
+      ],
+      [
+        "http://arxiv.org/abs/2311.07603",
+        "arXiv"
+      ]
+    ]
+  },
+  {
+    "paper_id": "xu2025languageguided",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.html",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "citation_title": "Language-Guided Audio-Visual Learning for Long-Term Sports Assessment",
+      "citation_author": "Guo, Wenzhong",
+      "citation_publication_date": "2025",
+      "citation_conference_title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "citation_firstpage": "23967",
+      "citation_lastpage": "23977",
+      "citation_pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.pdf"
+    },
+    "links": [
+      [
+        "https://cvpr.thecvf.com/",
+        ""
+      ],
+      [
+        "https://www.thecvf.com/",
+        ""
+      ],
+      [
+        "https://cvpr.thecvf.com/",
+        "CVPR 2025"
+      ],
+      [
+        "/menu",
+        "open access"
+      ],
+      [
+        "https://www.thecvf.com/",
+        "Computer Vision Foundation."
+      ],
+      [
+        "/content/CVPR2025/papers/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.pdf",
+        "pdf"
+      ],
+      [
+        "/content/CVPR2025/supplemental/Xu_Language-Guided_Audio-Visual_Learning_CVPR_2025_supplemental.pdf",
+        "supp"
+      ]
+    ]
+  },
+  {
+    "paper_id": "bai2022action",
+    "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6093_ECCV_2022_paper.php",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+      "description": "XXX",
+      "author": "XXX",
+      "generator": "XXX"
+    },
+    "links": [
+      [
+        "https://www.ecva.net/index.php",
+        "Home"
+      ],
+      [
+        "https://www.ecva.net/index.php#about",
+        "About"
+      ],
+      [
+        "https://www.ecva.net/index.php#conferences",
+        "Conferences"
+      ],
+      [
+        "https://www.ecva.net/index.php#awards",
+        "Awards"
+      ],
+      [
+        "https://www.ecva.net/index.php#board",
+        "Board"
+      ],
+      [
+        "https://www.ecva.net/papers.php",
+        "Papers"
+      ],
+      [
+        "sponsorship.php",
+        "Sponsorship"
+      ],
+      [
+        "https://www.ecva.net/archive.php",
+        "Archive"
+      ],
+      [
+        "https://link.springer.com/chapter/10.1007/978-3-031-19772-7_25",
+        "DOI"
+      ],
+      [
+        "mailto:info@ecva.net",
+        "info@ecva.net"
+      ],
+      [
+        "https://data-protection.mpi-klsb.mpg.de/inf/ecva.net",
+        "Data Protection"
+      ],
+      [
+        "https://imprint.mpi-klsb.mpg.de/inf/ecva.net",
+        "Imprint"
+      ]
+    ]
+  },
+  {
+    "paper_id": "majeedi2024rica2",
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8001_ECCV_2024_paper.php",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+      "description": "XXX",
+      "author": "XXX",
+      "generator": "XXX"
+    },
+    "links": [
+      [
+        "https://www.ecva.net/index.php",
+        "Home"
+      ],
+      [
+        "https://www.ecva.net/index.php#about",
+        "About"
+      ],
+      [
+        "https://www.ecva.net/index.php#conferences",
+        "Conferences"
+      ],
+      [
+        "https://www.ecva.net/index.php#awards",
+        "Awards"
+      ],
+      [
+        "https://www.ecva.net/index.php#board",
+        "Board"
+      ],
+      [
+        "https://www.ecva.net/papers.php",
+        "Papers"
+      ],
+      [
+        "sponsorship.php",
+        "Sponsorship"
+      ],
+      [
+        "https://www.ecva.net/archive.php",
+        "Archive"
+      ],
+      [
+        "https://link.springer.com/chapter/10.1007/978-3-031-73036-8_9",
+        "DOI"
+      ],
+      [
+        "mailto:info@ecva.net",
+        "info@ecva.net"
+      ],
+      [
+        "https://data-protection.mpi-klsb.mpg.de/inf/ecva.net",
+        "Data Protection"
+      ],
+      [
+        "https://imprint.mpi-klsb.mpg.de/inf/ecva.net",
+        "Imprint"
+      ]
+    ]
+  },
+  {
+    "paper_id": "zhou2024magr",
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php",
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+      "description": "XXX",
+      "author": "XXX",
+      "generator": "XXX"
+    },
+    "links": [
+      [
+        "https://www.ecva.net/index.php",
+        "Home"
+      ],
+      [
+        "https://www.ecva.net/index.php#about",
+        "About"
+      ],
+      [
+        "https://www.ecva.net/index.php#conferences",
+        "Conferences"
+      ],
+      [
+        "https://www.ecva.net/index.php#awards",
+        "Awards"
+      ],
+      [
+        "https://www.ecva.net/index.php#board",
+        "Board"
+      ],
+      [
+        "https://www.ecva.net/papers.php",
+        "Papers"
+      ],
+      [
+        "sponsorship.php",
+        "Sponsorship"
+      ],
+      [
+        "https://www.ecva.net/archive.php",
+        "Archive"
+      ],
+      [
+        "https://link.springer.com/chapter/10.1007/978-3-031-73247-8_22",
+        "DOI"
+      ],
+      [
+        "mailto:info@ecva.net",
+        "info@ecva.net"
+      ],
+      [
+        "https://data-protection.mpi-klsb.mpg.de/inf/ecva.net",
+        "Data Protection"
+      ],
+      [
+        "https://imprint.mpi-klsb.mpg.de/inf/ecva.net",
+        "Imprint"
+      ]
+    ]
+  }
+]

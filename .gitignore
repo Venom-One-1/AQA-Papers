@@ -1,0 +1,6 @@
+# Local archive of papers already tracked individually
+/AQA-Papers.zip
+
+# Local caches
+__pycache__/
+/%SystemDrive%/ProgramData/SogouInput/

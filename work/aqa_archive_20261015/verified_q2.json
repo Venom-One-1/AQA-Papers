@@ -1,0 +1,256 @@
+[
+  {
+    "paper_id": "xu2022finediving",
+    "title": "FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment",
+    "year": 2022,
+    "venue": "CVPR",
+    "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publication_status": "published",
+    "publication_date": "2022-06",
+    "doi": "",
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.pdf"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2022/html/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.html"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "bai2022action",
+    "title": "Action Quality Assessment with Temporal Parsing Transformer",
+    "year": 2022,
+    "venue": "ECCV",
+    "venue_full": "Computer Vision - ECCV 2022",
+    "publication_status": "published",
+    "publication_date": "2022-10-28",
+    "doi": "10.1007/978-3-031-19772-7_25",
+    "pdf_urls": [
+      "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136640416.pdf",
+      "https://arxiv.org/pdf/2207.09270"
+    ],
+    "source_urls": [
+      "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6093_ECCV_2022_paper.php",
+      "https://link.springer.com/chapter/10.1007/978-3-031-19772-7_25"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "zhang2023logo",
+    "title": "LOGO: A Long-Form Video Dataset for Group Action Quality Assessment",
+    "year": 2023,
+    "venue": "CVPR",
+    "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publication_status": "published",
+    "publication_date": "2023-06",
+    "doi": "",
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.pdf"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.html"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "xia2023skatingmixer",
+    "title": "Skating-Mixer: Long-Term Sport Audio-Visual Modeling with MLPs",
+    "year": 2023,
+    "venue": "AAAI",
+    "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence, 37(3), 2901-2909",
+    "publication_status": "published",
+    "publication_date": "2023-06-26",
+    "doi": "10.1609/aaai.v37i3.25392",
+    "pdf_urls": [
+      "https://ojs.aaai.org/index.php/AAAI/article/download/25392/25164"
+    ],
+    "source_urls": [
+      "https://ojs.aaai.org/index.php/AAAI/article/view/25392"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "xu2024fineparser",
+    "title": "FineParser: A Fine-grained Spatio-temporal Action Parser for Human-centric Action Quality Assessment",
+    "year": 2024,
+    "venue": "CVPR",
+    "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publication_status": "published",
+    "publication_date": "2024-06",
+    "doi": "",
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_CVPR_2024_paper.pdf"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_CVPR_2024_paper.html"
+    ],
+    "notes": "Corrected source-table PDF URL: official filename ends Action_Quality_CVPR_2024_paper.pdf, omitting Assessment."
+  },
+  {
+    "paper_id": "majeedi2024rica2",
+    "title": "RICA2: Rubric-Informed, Calibrated Assessment of Actions",
+    "year": 2024,
+    "venue": "ECCV",
+    "venue_full": "Computer Vision - ECCV 2024, LNCS 15121, 143-161",
+    "publication_status": "published",
+    "publication_date": "2024-11-21",
+    "doi": "10.1007/978-3-031-73036-8_9",
+    "pdf_urls": [
+      "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08001.pdf",
+      "https://arxiv.org/pdf/2408.02138"
+    ],
+    "source_urls": [
+      "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8001_ECCV_2024_paper.php",
+      "https://link.springer.com/chapter/10.1007/978-3-031-73036-8_9"
+    ],
+    "notes": "Publisher states first online/published 2024-11-21 but citation/copyright year 2025. Filename uses first formal publication year 2024; conference edition ECCV 2024. RICA2 represents superscript 2."
+  },
+  {
+    "paper_id": "zhou2024magr",
+    "title": "MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment",
+    "year": 2024,
+    "venue": "ECCV",
+    "venue_full": "Computer Vision - ECCV 2024, LNCS 15069, 375-392",
+    "publication_status": "published",
+    "publication_date": "2024-11-01",
+    "doi": "10.1007/978-3-031-73247-8_22",
+    "pdf_urls": [
+      "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01775.pdf",
+      "https://arxiv.org/pdf/2403.04398"
+    ],
+    "source_urls": [
+      "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php",
+      "https://link.springer.com/chapter/10.1007/978-3-031-73247-8_22",
+      "https://www.hubertshum.com/pbl_eccv2024caqa.htm"
+    ],
+    "notes": "Publisher first online 2024; print/copyright citation may use 2025. Filename uses first formal online publication year 2024."
+  },
+  {
+    "paper_id": "dadashzadeh2024pecop",
+    "title": "PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment",
+    "year": 2024,
+    "venue": "WACV",
+    "venue_full": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "publication_status": "published",
+    "publication_date": "2024-01",
+    "doi": "",
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/WACV2024/papers/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.pdf",
+      "https://arxiv.org/pdf/2311.07603"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2024/html/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.html"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "zhou2024cofinal",
+    "title": "CoFInAl: Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment",
+    "year": 2024,
+    "venue": "IJCAI",
+    "venue_full": "Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence, 1771-1779",
+    "publication_status": "published",
+    "publication_date": "2024",
+    "doi": "10.24963/ijcai.2024/196",
+    "pdf_urls": [
+      "https://www.ijcai.org/proceedings/2024/0196.pdf"
+    ],
+    "source_urls": [
+      "https://www.ijcai.org/proceedings/2024/0196"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "zeng2024multimodal",
+    "title": "Multimodal Action Quality Assessment",
+    "year": 2024,
+    "venue": "TIP",
+    "venue_full": "IEEE Transactions on Image Processing",
+    "publication_status": "published",
+    "publication_date": "2024",
+    "doi": "10.1109/TIP.2024.3362135",
+    "pdf_urls": [
+      "https://arxiv.org/pdf/2402.09444"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2402.09444",
+      "https://doi.org/10.1109/TIP.2024.3362135"
+    ],
+    "notes": "PAMFN paper by Ling-An Zeng and Wei-Shi Zheng; must not confuse with the distinct MCMOE paper."
+  },
+  {
+    "paper_id": "xu2025languageguided",
+    "title": "Language-Guided Audio-Visual Learning for Long-Term Sports Assessment",
+    "year": 2025,
+    "venue": "CVPR",
+    "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publication_status": "published",
+    "publication_date": "2025-06",
+    "doi": "",
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2025/papers/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.pdf"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.html"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "wang2026taichi",
+    "title": "TaiChi-AQA: A Dataset and Framework for Action Quality Assessment and Visual Analysis",
+    "year": 2026,
+    "venue": "IET Computer Vision",
+    "venue_full": "IET Computer Vision 20(1), e70053",
+    "publication_status": "published",
+    "publication_date": "2025-12-29",
+    "doi": "10.1049/cvi2.70053",
+    "pdf_urls": [
+      "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cvi2.70053",
+      "https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/cvi2.70053",
+      "https://onlinelibrary.wiley.com/doi/pdf/10.1049/cvi2.70053",
+      "https://www.researchgate.net/publication/399156000_TaiChi-AQA_A_Dataset_and_Framework_for_Action_Quality_Assessment_and_Visual_Analysis/links/6952bd6327359023a0115919/TaiChi-AQA-A-Dataset-and-Framework-for-Action-Quality-Assessment-and-Visual-Analysis.pdf"
+    ],
+    "source_urls": [
+      "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cvi2.70053",
+      "https://www.researchgate.net/publication/399156000_TaiChi-AQA_A_Dataset_and_Framework_for_Action_Quality_Assessment_and_Visual_Analysis"
+    ],
+    "notes": "First published online 2025-12-29; official volume 20 issue 1 and publisher citation year 2026. Open Access per publisher. PDF URLs are publisher endpoint candidates; download accessibility pending. ResearchGate shows Publisher Full-text provided by Wiley and CC BY-NC-ND 4.0, with a public PDF link (accessibility pending)."
+  },
+  {
+    "paper_id": "xu2026limssr",
+    "title": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations",
+    "year": 2026,
+    "venue": "ICML",
+    "venue_full": "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:142223-142248",
+    "publication_status": "published",
+    "publication_date": "2026-07-06/2026-07-11",
+    "doi": "",
+    "pdf_urls": [
+      "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26bo/xu26bo.pdf",
+      "https://arxiv.org/pdf/2605.00434"
+    ],
+    "source_urls": [
+      "https://proceedings.mlr.press/v306/xu26bo.html"
+    ],
+    "notes": ""
+  },
+  {
+    "paper_id": "xu2026moake",
+    "title": "MoAKE: Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts",
+    "year": 2026,
+    "venue": "ECCV",
+    "venue_full": "Computer Vision - ECCV 2026, LNCS 17005, 294-312",
+    "publication_status": "published",
+    "publication_date": "2026-09-10",
+    "doi": "10.1007/978-3-032-37369-4_16",
+    "pdf_urls": [
+      "https://arxiv.org/pdf/2607.19826"
+    ],
+    "source_urls": [
+      "https://link.springer.com/chapter/10.1007/978-3-032-37369-4_16",
+      "https://arxiv.org/abs/2607.19826",
+      "https://github.com/XuHuangbiao/MoAKE"
+    ],
+    "notes": "Updated source-table status from author-confirmed acceptance to formally published: Springer chapter first online 2026-09-10. Publisher copy requires subscription; legal arXiv author version provided."
+  }
+]

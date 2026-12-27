@@ -1,0 +1,1672 @@
+{
+  "summary": {
+    "checked_on": "2026-10-15",
+    "unique_requested": 35,
+    "configuration_requested": 38,
+    "unique_available": 34,
+    "reused_unique": 15,
+    "downloaded_unique": 19,
+    "unresolved_unique": 1,
+    "archived_pdf_copies": 37,
+    "intentional_cross_quadrant_duplicate_groups": 3,
+    "quadrants": {
+      "Q1": {
+        "requested": 5,
+        "pdfs": 4
+      },
+      "Q2": {
+        "requested": 15,
+        "pdfs": 15
+      },
+      "Q3": {
+        "requested": 13,
+        "pdfs": 13
+      },
+      "Q4": {
+        "requested": 5,
+        "pdfs": 5
+      }
+    },
+    "all_pdf_headers_valid": true,
+    "all_pdfs_parseable": true,
+    "all_first_page_titles_match": true,
+    "all_copy_hashes_match": true
+  },
+  "ccf": {
+    "edition": "CCF第七版（2026-03-31发布，2026-04-09勘误）",
+    "checked_on": "2026-10-15",
+    "official_announcement": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+    "document_mirror": "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf",
+    "document_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+    "retrieval_note": "官方发布说明可由浏览检索读取，终端官方网页返回浏览器验证；等级逐项核对公开镜像承载的2026年CCF原始目录PDF。",
+    "rank_basis": "使用当前目录的venue等级，不声称是论文发表当年的历史等级；非CCF表示未收录或Workshop，未评级表示预印本；非质量评价。",
+    "venue_mapping": {
+      "CVPR": {
+        "filename_venue": "CVPR",
+        "ccf_level": "A",
+        "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+      },
+      "ECCV": {
+        "filename_venue": "ECCV",
+        "ccf_level": "B",
+        "basis": "人工智能 B 类会议；第七版 PDF 第58页"
+      },
+      "AAAI": {
+        "filename_venue": "AAAI",
+        "ccf_level": "A",
+        "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+      },
+      "NeurIPS": {
+        "filename_venue": "NeurIPS",
+        "ccf_level": "A",
+        "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+      },
+      "NeurIPS-Datasets-and-Benchmarks": {
+        "filename_venue": "NeurIPS",
+        "ccf_level": "A",
+        "basis": "NeurIPS正式Datasets and Benchmarks论文集，非Workshop；第七版 PDF 第57页"
+      },
+      "IJCAI": {
+        "filename_venue": "IJCAI",
+        "ccf_level": "B",
+        "basis": "按当前第七版人工智能 B 类标注；第七版 PDF 第58页；不使用旧版A类"
+      },
+      "ICML": {
+        "filename_venue": "ICML",
+        "ccf_level": "A",
+        "basis": "人工智能 A 类会议；第七版 PDF 第57页"
+      },
+      "ACCV": {
+        "filename_venue": "ACCV",
+        "ccf_level": "C",
+        "basis": "人工智能 C 类会议；第七版 PDF 第59页"
+      },
+      "TIP": {
+        "filename_venue": "TIP",
+        "ccf_level": "A",
+        "basis": "计算机图形学与多媒体 A 类期刊；第七版 PDF 第44页"
+      },
+      "CVIU": {
+        "filename_venue": "CVIU",
+        "ccf_level": "B",
+        "basis": "人工智能 B 类期刊；第七版 PDF 第52页"
+      },
+      "The Visual Computer": {
+        "filename_venue": "TVC",
+        "ccf_level": "C",
+        "basis": "计算机图形学与多媒体 C 类期刊；第七版 PDF 第46页"
+      },
+      "IET Computer Vision": {
+        "filename_venue": "IET-CVI",
+        "ccf_level": "C",
+        "basis": "人工智能 C 类期刊；第七版 PDF 第54页"
+      },
+      "CHI": {
+        "filename_venue": "CHI",
+        "ccf_level": "A",
+        "basis": "人机交互与普适计算 A 类会议；第七版 PDF 第64页"
+      },
+      "WACV": {
+        "filename_venue": "WACV",
+        "ccf_level": "非CCF",
+        "basis": "WACV未列入当前第七版目录"
+      },
+      "Sensors": {
+        "filename_venue": "Sensors",
+        "ccf_level": "非CCF",
+        "basis": "Sensors未列入当前第七版目录"
+      },
+      "PLOS ONE": {
+        "filename_venue": "PLOS-ONE",
+        "ccf_level": "非CCF",
+        "basis": "PLOS ONE未列入当前第七版目录"
+      },
+      "CVPRW-SAUAFG": {
+        "filename_venue": "CVPRW-SAUAFG",
+        "ccf_level": "非CCF",
+        "basis": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明"
+      },
+      "CVPRW-CVsports": {
+        "filename_venue": "CVPRW-CVsports",
+        "ccf_level": "非CCF",
+        "basis": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明"
+      },
+      "arXiv": {
+        "filename_venue": "arXiv",
+        "ccf_level": "未评级",
+        "basis": "预印本，无已核实正式发表venue，暂不分配CCF等级"
+      },
+      "OpenReview-submission": {
+        "filename_venue": "OpenReview-submission",
+        "ccf_level": "待核实",
+        "basis": "投稿决定及首次公开年份未核实，不继承ICLR等级"
+      }
+    }
+  },
+  "papers": [
+    {
+      "paper_id": "fu2025qaqa",
+      "title": "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+      "year": 2025,
+      "venue": "Sensors",
+      "venue_full": "Sensors 25(23):7160",
+      "ccf_level": "非CCF",
+      "ccf_note": "Sensors未列入当前第七版目录",
+      "doi": "10.3390/s25237160",
+      "publication_date": "2025-11-24",
+      "publication_status": "published",
+      "quadrants": [
+        "Q1"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-07160/article_deploy/sensors-25-07160.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/",
+        "https://www.mdpi.com/1424-8220/25/23/7160",
+        "https://github.com/waHAHJIAHAO/QAQA"
+      ],
+      "notes": "正式Sensors开放获取版；2025-11-24发表，已从MDPI官方静态CDN取得20页PDF。",
+      "paths": [
+        "Q1_无任务专用训练_评分排名/2025_Sensors_非CCF_Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education.pdf"
+      ],
+      "sha256": "f0ee0d46dc791721db057a6dc1f30e020598b4830fa18a0b3b4d5d6dc06d9b5e",
+      "pages": 20,
+      "bytes": 3586480,
+      "status": "downloaded",
+      "attempts": [
+        {
+          "url": "https://www.mdpi.com/1424-8220/25/23/7160/pdf",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.mdpi.com/1424-8220/25/23/7160/pdf",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ],
+      "configurations": [
+        {
+          "quadrant": "Q1",
+          "variant": "main",
+          "short_name": "QAQA / Anomaly-Aware DTW",
+          "task_specific_training": "no",
+          "classification_evidence": "预训练姿态估计后计算几何特征、异常检测和自适应约束 DTW；质量分数由距离公式聚合，方法明确称为无监督、无需重训练。",
+          "scope_caveat": "仍依赖预训练姿态模型、参考动作、参数设计及 DBSCAN 的逐序列拟合；不是完全无先验或无需任何数据处理。正式实验主要输出数值质量分数。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "freitas2026vlm",
+      "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+      "year": 2026,
+      "venue": "CVPRW-SAUAFG",
+      "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), SAUAFG workshop",
+      "ccf_level": "非CCF",
+      "ccf_note": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明",
+      "doi": "",
+      "publication_date": "2026",
+      "publication_status": "published_workshop",
+      "quadrants": [
+        "Q1",
+        "Q4"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\zijie\\CVPR_Workshop_2026_Can Vision Language Models Judge Action Quality An Empirical Evaluation.pdf",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+        "https://sauafg-workshop.github.io/",
+        "https://web.ist.utl.pt/rmch/research/publications",
+        "https://arxiv.org/abs/2604.08294"
+      ],
+      "notes": "正式CVPRW/SAUAFG 2026论文；复用本地公开版本。评分/排名配置归Q1，错误诊断配置归Q4。Workshop不继承CVPR主会等级。",
+      "paths": [
+        "Q1_无任务专用训练_评分排名/2026_CVPRW-SAUAFG_非CCF_Can Vision Language Models Judge Action Quality_ An Empirical Evaluation.pdf",
+        "Q4_无任务专用训练_诊断反馈/2026_CVPRW-SAUAFG_非CCF_Can Vision Language Models Judge Action Quality_ An Empirical Evaluation.pdf"
+      ],
+      "sha256": "8b928aae09528536239891c311b44e5d2f0edc0cd0305210c88af084908615e7",
+      "pages": 26,
+      "bytes": 1822333,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q1",
+          "variant": "score_and_ranking",
+          "short_name": "Off-the-shelf VLM scoring",
+          "task_specific_training": "no",
+          "classification_evidence": "使用现成 Gemini、Qwen、InternVL 的提示式推理；评分任务直接预测执行分/GOE，成对任务判断哪次执行更好，不进行额外训练。",
+          "scope_caveat": "代表一个正式发表的训练自由评测配置，不是证明高性能的新评分算法；同篇的具体错误诊断配置另列 Q4。"
+        },
+        {
+          "quadrant": "Q4",
+          "variant": "error_diagnosis",
+          "short_name": "Off-the-shelf VLM error diagnosis",
+          "task_specific_training": "no",
+          "classification_evidence": "同篇直接提示现成 VLM 判断健身技术要点合规与具体错误标签，未训练下游错误识别器。",
+          "scope_caveat": "这是诊断/验证配置，非完整自然语言纠正反馈；评分/成对比较配置另列 Q1。"
+        }
+      ],
+      "pdf_version": "arXiv:2604.08294v1"
+    },
+    {
+      "paper_id": "openreview_med_acdtw",
+      "title": "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+      "year": 2026,
+      "venue": "OpenReview-submission",
+      "venue_full": "OpenReview manuscript submitted to ICLR 2026; final decision unverified",
+      "ccf_level": "待核实",
+      "ccf_note": "投稿决定及首次公开年份未核实，不继承ICLR等级",
+      "doi": "",
+      "publication_date": null,
+      "publication_status": "submission_decision_unverified",
+      "quadrants": [
+        "Q1"
+      ],
+      "source_kind": "unresolved",
+      "download_url": "",
+      "reused_from": "",
+      "source_urls": [
+        "https://openreview.net/pdf?id=SB4LrFt5Zu",
+        "https://openreview.net/forum?id=SB4LrFt5Zu",
+        "https://openreview.net/pdf/061d45c5db0c11ad5dd49cd9a1afa6482d4a9aed.pdf",
+        "https://arxiv.org/abs/2410.14161"
+      ],
+      "notes": "搜索索引仍可见官方PDF首页标题、Anonymous authors、Under review as a conference paper at ICLR 2026和MED-ACDTW摘要。2026为原清单中的投稿周期标签；首次投稿的日历年份/日期与最终决定均未核实，不能写成ICLR正式发表。论坛返回浏览器验证；标准公开API https://api2.openreview.net/notes?id=SB4LrFt5Zu 返回HTTP403；索引中的hash PDF无法直接获取。未绕过访问控制。下载若仍失败，应列入未获取项，不以相近标题论文替代。 另有高度相关旧稿 Unlabeled Action Quality Assessment Based on Multi-dimensional Adaptive Constrained Dynamic Time Warping (arXiv:2410.14161，v1 2024-10-18，v2 2024-10-27)，作者Renguang Chen等，MED-ACDTW/BGym和Table4、Table5各数值与OpenReview索引一致；本地2024目录已存28页v1。arXiv当前仍为旧标题，未显式确认两稿版本关系，因此仅作相关可读旧稿链接，不将其当作目标投稿PDF成功下载，亦不以新标题重命名旧稿。",
+      "paths": [],
+      "sha256": "",
+      "pages": 0,
+      "bytes": 0,
+      "status": "unresolved",
+      "attempts": [
+        {
+          "url": "https://openreview.net/pdf?id=SB4LrFt5Zu",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://openreview.net/pdf?id=SB4LrFt5Zu",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ],
+      "configurations": [
+        {
+          "quadrant": "Q1",
+          "variant": "main",
+          "short_name": "MED-ACDTW",
+          "task_specific_training": "no",
+          "classification_evidence": "公开投稿 PDF 描述基于骨架几何特征与 DTW 的训练自由评分，不学习质量回归器。",
+          "scope_caveat": "检索索引中的投稿 PDF 标为 ICLR 2026 在审；直接论坛/PDF 被浏览器验证拦截，缓存地址重新访问为 404。未核实最终决定、首次提交日期及完整方法，暂列候选，不能写成 ICLR 2026 正式论文。"
+        }
+      ],
+      "failure_reason": "OpenReview公开PDF端点HTTP403，论坛要求浏览器验证；公开API亦403，未找到可核实的目标稿合法替代下载源。"
+    },
+    {
+      "paper_id": "hou2025interpretable",
+      "title": "Interpretable two-stage action quality assessment via 3D human pose estimation and dynamic feature alignment",
+      "year": 2025,
+      "venue": "TVC",
+      "venue_full": "The Visual Computer 41:11463–11478",
+      "ccf_level": "C",
+      "ccf_note": "计算机图形学与多媒体 C 类期刊；第七版 PDF 第46页",
+      "doi": "10.1007/s00371-025-04101-6",
+      "publication_date": "2025-07-17",
+      "publication_status": "published",
+      "quadrants": [
+        "Q1"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2025\\TVC_Interpretable Two-Stage Action Quality Assessment Via 3D Human Pose Estimation and Dynamic Feature Alignment.pdf",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s00371-025-04101-6"
+      ],
+      "notes": "正式The Visual Computer 2025版，2025-07-17在线，41:11463–11478；复用用户已有16页PDF。原分类仅对质量评估阶段作条件归类。",
+      "paths": [
+        "Q1_无任务专用训练_评分排名/2025_TVC_C_Interpretable two-stage action quality assessment via 3D human pose estimation and dynamic feature alignment.pdf"
+      ],
+      "sha256": "d19fee74310268b99bf44a0ceb340b2cd317a454ee2eefa4cdc7104fc7f1c717",
+      "pages": 16,
+      "bytes": 2483573,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q1",
+          "variant": "main",
+          "short_name": "Two-stage 3D + DTW (Hou et al.)",
+          "task_specific_training": "conditional_assessment_stage",
+          "classification_evidence": "公开摘要将评估阶段描述为静态/动态特征的改进 DTW 对齐与分数汇总，未描述质量回归器；同时明确训练了新的 MiETransformer 姿态估计器。",
+          "scope_caveat": "只能暂按质量评估阶段放在 Q1；整套系统包含新训练的姿态网络。全文访问受限，需取得全文后确认是否还存在质量监督拟合。不要用作无条件 training-free 代表作。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "velesaca2026diving",
+      "title": "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2609.19354v1",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "doi": "10.48550/arXiv.2609.19354",
+      "publication_date": "2026-09-16",
+      "publication_status": "preprint",
+      "quadrants": [
+        "Q1",
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2609.19354",
+      "reused_from": "",
+      "source_urls": [
+        "https://arxiv.org/abs/2609.19354"
+      ],
+      "notes": "arXiv预印本，2026-09-16首稿；原始VLM直接评分与另行拟合的集成回归分别归Q1/Q2，不等同于全流程训练自由。",
+      "paths": [
+        "Q1_无任务专用训练_评分排名/2026_arXiv_未评级_Can Vision-Language Models Judge Olympic Diving_ From Reasoning to Scores in Zero-Shot Action Quality Assessment.pdf",
+        "Q2_有任务专用训练_评分排名/2026_arXiv_未评级_Can Vision-Language Models Judge Olympic Diving_ From Reasoning to Scores in Zero-Shot Action Quality Assessment.pdf"
+      ],
+      "sha256": "c4cffe692ab713054257aaf99cabd125d41c9c6c5e1662a4a60603695f82932f",
+      "pages": 12,
+      "bytes": 795366,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q1",
+          "variant": "direct_vlm_baseline",
+          "short_name": "Olympic Diving VLM (direct scores)",
+          "task_specific_training": "no",
+          "classification_evidence": "原始 VLM 直接输出零样本数值分数；与该文另行拟合的集成回归方案区别对待。",
+          "scope_caveat": "这里只归类原始零样本基线，不能将该文完整提案归为训练自由。"
+        },
+        {
+          "quadrant": "Q2",
+          "variant": "ensemble_regression",
+          "short_name": "Olympic Diving VLM (ensemble regression)",
+          "task_specific_training": "yes",
+          "classification_evidence": "对 VLM 推理文本做 TF-IDF、降维及集成回归，拟合最终竞赛分数；整体包含训练的质量预测器。",
+          "scope_caveat": "标题的 zero-shot 指 VLM 使用方式，不代表完整的集成评分流程无需训练。"
+        }
+      ],
+      "pdf_version": "作者公开预印本"
+    },
+    {
+      "paper_id": "xu2022finediving",
+      "title": "FineDiving: A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment",
+      "year": 2022,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2022-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Xu_FineDiving_A_Fine-Grained_Dataset_for_Procedure-Aware_Action_Quality_Assessment_CVPR_2022_paper.html"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2022_CVPR_A_FineDiving - A Fine-Grained Dataset for Procedure-Aware Action Quality Assessment.pdf"
+      ],
+      "sha256": "8f5908fab9b132002ebbaf56226e61da8e586ea6583a37b756cf10c261c1e9a0",
+      "pages": 10,
+      "bytes": 6500644,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "TSA (FineDiving)",
+          "task_specific_training": "yes",
+          "classification_evidence": "使用程序/时序标注学习程序感知表征与 Temporal Segmentation Attention，训练质量分数回归。",
+          "scope_caveat": "FineDiving 是数据集/论文名，TSA 才是该论文提出的方法。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "bai2022action",
+      "title": "Action Quality Assessment with Temporal Parsing Transformer",
+      "year": 2022,
+      "venue": "ECCV",
+      "venue_full": "Computer Vision - ECCV 2022",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类会议；第七版 PDF 第58页",
+      "doi": "10.1007/978-3-031-19772-7_25",
+      "publication_date": "2022-10-28",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2207.09270",
+      "reused_from": "",
+      "source_urls": [
+        "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6093_ECCV_2022_paper.php",
+        "https://link.springer.com/chapter/10.1007/978-3-031-19772-7_25"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2022_ECCV_B_Action Quality Assessment with Temporal Parsing Transformer.pdf"
+      ],
+      "sha256": "7ca497cc1c8375bef1f25aedda65edb122821e840ea65a58c35b8be5998f97d5",
+      "pages": 17,
+      "bytes": 1275030,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "TPT",
+          "task_specific_training": "yes",
+          "classification_evidence": "学习 Temporal Parsing Transformer 和对比式分数回归；输出数值分数而非教练反馈。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2207.09270v1"
+    },
+    {
+      "paper_id": "zhang2023logo",
+      "title": "LOGO: A Long-Form Video Dataset for Group Action Quality Assessment",
+      "year": 2023,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2023-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_LOGO_A_Long-Form_Video_Dataset_for_Group_Action_Quality_Assessment_CVPR_2023_paper.html"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2023_CVPR_A_LOGO - A Long-Form Video Dataset for Group Action Quality Assessment.pdf"
+      ],
+      "sha256": "949f5094215b74707e282a24ca4ed7645f5a09e164799d266c731b37b498c960",
+      "pages": 10,
+      "bytes": 6086881,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "GOAT (LOGO)",
+          "task_specific_training": "yes",
+          "classification_evidence": "作者代码给出 GOAT 的训练流程，将群体关系表征用于 USDL/CoRe 评分；不生成动作纠正语言。",
+          "scope_caveat": "LOGO 是长视频数据集，方法名称为 GrOup-aware ATtention (GOAT)。长视频 AQA 并非空白。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "xia2023skatingmixer",
+      "title": "Skating-Mixer: Long-Term Sport Audio-Visual Modeling with MLPs",
+      "year": 2023,
+      "venue": "AAAI",
+      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence, 37(3), 2901-2909",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "10.1609/aaai.v37i3.25392",
+      "publication_date": "2023-06-26",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://ojs.aaai.org/index.php/AAAI/article/download/25392/25164",
+      "reused_from": "",
+      "source_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/25392"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2023_AAAI_A_Skating-Mixer - Long-Term Sport Audio-Visual Modeling with MLPs.pdf"
+      ],
+      "sha256": "0294fcfe03ab895bf8b54597aae49a8475b3377191421d39194cdb065558132d",
+      "pages": 9,
+      "bytes": 1447919,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "Skating-Mixer",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练 memory-recurrent MLP 音视频模型预测花滑评分；面向多分钟视频，不输出自然语言训练反馈。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "xu2024fineparser",
+      "title": "FineParser: A Fine-grained Spatio-temporal Action Parser for Human-centric Action Quality Assessment",
+      "year": 2024,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2024-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_CVPR_2024_paper.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_CVPR_2024_paper.html"
+      ],
+      "notes": "Corrected source-table PDF URL: official filename ends Action_Quality_CVPR_2024_paper.pdf, omitting Assessment.",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_CVPR_A_FineParser - A Fine-grained Spatio-temporal Action Parser for Human-centric Action Quality Assessment.pdf"
+      ],
+      "sha256": "7c25c9a4d04cda2bec4406fe939c54067c79b668091601981f6aef6e19793148",
+      "pages": 10,
+      "bytes": 1621437,
+      "status": "downloaded",
+      "attempts": [
+        {
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_FineParser_A_Fine-grained_Spatio-temporal_Action_Parser_for_Human-centric_Action_Quality_Assessment_CVPR_2024_paper.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "FineParser",
+          "task_specific_training": "yes",
+          "classification_evidence": "学习人体空间掩码及细粒度时序解析并服务质量分数回归；可解释的解析结果不是自然语言指导。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "majeedi2024rica2",
+      "title": "RICA2: Rubric-Informed, Calibrated Assessment of Actions",
+      "year": 2024,
+      "venue": "ECCV",
+      "venue_full": "Computer Vision - ECCV 2024, LNCS 15121, 143-161",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类会议；第七版 PDF 第58页",
+      "doi": "10.1007/978-3-031-73036-8_9",
+      "publication_date": "2024-11-21",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\zijie\\ECCV_2024_RICA2 Rubric-Informed, Calibrated Assessment of Actions.pdf",
+      "source_urls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8001_ECCV_2024_paper.php",
+        "https://link.springer.com/chapter/10.1007/978-3-031-73036-8_9"
+      ],
+      "notes": "Publisher states first online/published 2024-11-21 but citation/copyright year 2025. Filename uses first formal publication year 2024; conference edition ECCV 2024. RICA2 represents superscript 2.",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_ECCV_B_RICA2 - Rubric-Informed, Calibrated Assessment of Actions.pdf"
+      ],
+      "sha256": "7e823d8b5d6f283699f8e0b1b8a733cfb16e45373dd847b198cd07391a4e53c6",
+      "pages": 18,
+      "bytes": 2154727,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "RICA2",
+          "task_specific_training": "yes",
+          "classification_evidence": "规则和语言步骤描述进入可训练表征、信息瓶颈及分数回归模块；训练目标包含分数监督。",
+          "scope_caveat": "使用评分 rubric/语言知识并不意味着不训练，也不等于输出教练式反馈。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "zhou2024magr",
+      "title": "MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment",
+      "year": 2024,
+      "venue": "ECCV",
+      "venue_full": "Computer Vision - ECCV 2024, LNCS 15069, 375-392",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类会议；第七版 PDF 第58页",
+      "doi": "10.1007/978-3-031-73247-8_22",
+      "publication_date": "2024-11-01",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\Geodesic Distance\\2024_ECCV_MAGR - Manifold-Aligned Graph Regularization for Continual Action Quality Assessment.pdf",
+      "source_urls": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php",
+        "https://link.springer.com/chapter/10.1007/978-3-031-73247-8_22",
+        "https://www.hubertshum.com/pbl_eccv2024caqa.htm"
+      ],
+      "notes": "Publisher first online 2024; print/copyright citation may use 2025. Filename uses first formal online publication year 2024.",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_ECCV_B_MAGR - Manifold-Aligned Graph Regularization for Continual Action Quality Assessment.pdf"
+      ],
+      "sha256": "94f697dd7b856fea4317d8c1a070e617701abb592e8675f673edec562c80b0bb",
+      "pages": 25,
+      "bytes": 3888977,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "MAGR",
+          "task_specific_training": "yes",
+          "classification_evidence": "以流式任务进行质量模型训练，使用流形对齐和图正则抑制遗忘，最终仍为分数预测。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2403.04398v1"
+    },
+    {
+      "paper_id": "dadashzadeh2024pecop",
+      "title": "PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment",
+      "year": 2024,
+      "venue": "WACV",
+      "venue_full": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision",
+      "ccf_level": "非CCF",
+      "ccf_note": "WACV未列入当前第七版目录",
+      "doi": "",
+      "publication_date": "2024-01",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2311.07603",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/WACV2024/html/Dadashzadeh_PECoP_Parameter_Efficient_Continual_Pretraining_for_Action_Quality_Assessment_WACV_2024_paper.html"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_WACV_非CCF_PECoP - Parameter Efficient Continual Pretraining for Action Quality Assessment.pdf"
+      ],
+      "sha256": "e7591ca9ebcf1fd4c4058d2e5e96a0c89b9a70bef96a824b2c5a84eca587d0bc",
+      "pages": 12,
+      "bytes": 1535326,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "PECoP",
+          "task_specific_training": "yes",
+          "classification_evidence": "3D-Adapters 进行额外自监督预训练，随后用于 MUSDL、CoRe、TSA 等学习型 AQA 方法。",
+          "scope_caveat": "自监督、参数高效都仍然属于有任务相关训练；不能归为 training-free。"
+        }
+      ],
+      "pdf_version": "arXiv:2311.07603v1"
+    },
+    {
+      "paper_id": "zhou2024cofinal",
+      "title": "CoFInAl: Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment",
+      "year": 2024,
+      "venue": "IJCAI",
+      "venue_full": "Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence, 1771-1779",
+      "ccf_level": "B",
+      "ccf_note": "按当前第七版人工智能 B 类标注；第七版 PDF 第58页；不使用旧版A类",
+      "doi": "10.24963/ijcai.2024/196",
+      "publication_date": "2024",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://www.ijcai.org/proceedings/2024/0196.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://www.ijcai.org/proceedings/2024/0196"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_IJCAI_B_CoFInAl - Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment.pdf"
+      ],
+      "sha256": "a980110eebb4707d1c7b8504ac379d2b3991fce4b9a82e0fe45b6e320dae0dc6",
+      "pages": 9,
+      "bytes": 1178389,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "CoFInAl",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练粗等级原型并利用细等级原型完成质量判别；instruction alignment 服务等级/分数而非训练指导生成。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "zeng2024multimodal",
+      "title": "Multimodal Action Quality Assessment",
+      "year": 2024,
+      "venue": "TIP",
+      "venue_full": "IEEE Transactions on Image Processing",
+      "ccf_level": "A",
+      "ccf_note": "计算机图形学与多媒体 A 类期刊；第七版 PDF 第44页",
+      "doi": "10.1109/TIP.2024.3362135",
+      "publication_date": "2024",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2402.09444",
+      "reused_from": "",
+      "source_urls": [
+        "https://arxiv.org/abs/2402.09444",
+        "https://doi.org/10.1109/TIP.2024.3362135"
+      ],
+      "notes": "PAMFN paper by Ling-An Zeng and Wei-Shi Zheng; must not confuse with the distinct MCMOE paper.",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2024_TIP_A_Multimodal Action Quality Assessment.pdf"
+      ],
+      "sha256": "42280a98879c795b79ef8fd6df832104285accba111a0074ac3342bbe400291f",
+      "pages": 15,
+      "bytes": 2687322,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "PAMFN",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练 RGB、光流、音频分支及渐进自适应融合，提升分数回归。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2402.09444v3"
+    },
+    {
+      "paper_id": "xu2025languageguided",
+      "title": "Language-Guided Audio-Visual Learning for Long-Term Sports Assessment",
+      "year": 2025,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2025-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2025\\CVPR_Language-Guided Audio-Visual Learning for Long-Term Sports Assessment.pdf",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Xu_Language-Guided_Audio-Visual_Learning_for_Long-Term_Sports_Assessment_CVPR_2025_paper.html"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2025_CVPR_A_Language-Guided Audio-Visual Learning for Long-Term Sports Assessment.pdf"
+      ],
+      "sha256": "22fb6d96be229ed949e297109d3594ff39178366f53fa00f426f5262f77c1c98",
+      "pages": 11,
+      "bytes": 2838106,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "LAV",
+          "task_specific_training": "yes",
+          "classification_evidence": "语言引导音视频表征学习最终用于长时体育动作评分，而非输出教练指导段落。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "wang2026taichi",
+      "title": "TaiChi-AQA: A Dataset and Framework for Action Quality Assessment and Visual Analysis",
+      "year": 2026,
+      "venue": "IET-CVI",
+      "venue_full": "IET Computer Vision 20(1), e70053",
+      "ccf_level": "C",
+      "ccf_note": "人工智能 C 类期刊；第七版 PDF 第54页",
+      "doi": "10.1049/cvi2.70053",
+      "publication_date": "2025-12-29",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\TaiChi\\TaiChi-AQA.pdf",
+      "source_urls": [
+        "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cvi2.70053",
+        "https://www.researchgate.net/publication/399156000_TaiChi-AQA_A_Dataset_and_Framework_for_Action_Quality_Assessment_and_Visual_Analysis"
+      ],
+      "notes": "2026年正式卷20(1):e70053，首次在线2025-12-29；复用本地已验证的19页期刊PDF。",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2026_IET-CVI_C_TaiChi-AQA - A Dataset and Framework for Action Quality Assessment and Visual Analysis.pdf"
+      ],
+      "sha256": "b101805e3e489856cbcca87aa692b83fd2b83b0caab184eabf8dd62a1d6cd747",
+      "pages": 19,
+      "bytes": 2223376,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "TaiChi-AQA / attention-gMLP-DAE",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练 attention/gMLP 与分数分布自编码器；数据提供分数及动作描述，但不是针对每次错误的教练反馈生成模型。",
+          "scope_caveat": "2025-12-29 首次在线发表，2026 年正式卷期；1313 个短片来自 55 个长视频。动作步骤描述不等于专家纠错反馈。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "xu2026moake",
+      "title": "MoAKE: Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts",
+      "year": 2026,
+      "venue": "ECCV",
+      "venue_full": "Computer Vision - ECCV 2026, LNCS 17005, 294-312",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类会议；第七版 PDF 第58页",
+      "doi": "10.1007/978-3-032-37369-4_16",
+      "publication_date": "2026-09-10",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2607.19826",
+      "reused_from": "",
+      "source_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37369-4_16",
+        "https://arxiv.org/abs/2607.19826",
+        "https://github.com/XuHuangbiao/MoAKE"
+      ],
+      "notes": "已核实ECCV 2026正式Springer章节，2026-09-10在线，pp.294–312，DOI 10.1007/978-3-032-37369-4_16；归档作者公开arXiv本。",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2026_ECCV_B_MoAKE - Toward Unified All-in-One Action Quality Assessment via Mixture of Action Knowledge Experts.pdf"
+      ],
+      "sha256": "0bd46a0a2def4e22d75214da0fc4665cb7ad3b1361ec6786b6a4713e7886fbe4",
+      "pages": 29,
+      "bytes": 9617040,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "MoAKE",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练动作知识专家和动态聚合网络；作者代码明确提供 380 epoch 训练及训练后 checkpoint 测试。",
+          "scope_caveat": "作者仓库及 arXiv 注释标为 ECCV 2026，未取得正式 proceedings 页面；zero/few-shot 测试不表示评分模型从未训练。"
+        }
+      ],
+      "pdf_version": "arXiv:2607.19826v1"
+    },
+    {
+      "paper_id": "xu2026limssr",
+      "title": "LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations",
+      "year": 2026,
+      "venue": "ICML",
+      "venue_full": "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:142223-142248",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2026-07-06/2026-07-11",
+      "publication_status": "published",
+      "quadrants": [
+        "Q2"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2026\\ICML_LIMSSR_ LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations.pdf",
+      "source_urls": [
+        "https://proceedings.mlr.press/v306/xu26bo.html"
+      ],
+      "notes": "",
+      "paths": [
+        "Q2_有任务专用训练_评分排名/2026_ICML_A_LIMSSR - LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations.pdf"
+      ],
+      "sha256": "9a6e3ef7d6bafbea590b312ee181627f1ecce040a7b29a1c771e01049d7c6a2c",
+      "pages": 24,
+      "bytes": 15808164,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q2",
+          "variant": "main",
+          "short_name": "LIMSSR",
+          "task_specific_training": "yes",
+          "classification_evidence": "在训练时不完整模态条件下学习序列到分数推理及融合模块；LLM 使用不改变任务专用训练的事实。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2605.00434v1"
+    },
+    {
+      "paper_id": "zhao2022posefeedback",
+      "title": "3D Pose Based Feedback for Physical Exercises",
+      "year": 2023,
+      "venue": "ACCV",
+      "venue_full": "Computer Vision - ACCV 2022, Proceedings Part IV, Lecture Notes in Computer Science 13844:189-205",
+      "ccf_level": "C",
+      "ccf_note": "人工智能 C 类会议；第七版 PDF 第59页",
+      "doi": "10.1007/978-3-031-26316-3_12",
+      "publication_date": "2023-03-02",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://openaccess.thecvf.com/content/ACCV2022/papers/Zhao_3D_Pose_Based_Feedback_For_Physical_Exercises_ACCV_2022_paper.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/ACCV2022/html/Zhao_3D_Pose_Based_Feedback_For_Physical_Exercises_ACCV_2022_paper.html",
+        "https://link.springer.com/chapter/10.1007/978-3-031-26316-3_12"
+      ],
+      "notes": "会议届次ACCV 2022，Springer正式出版2023-03-02；文件名使用2023。归档CVF开放获取的会议版17页PDF。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2023_ACCV_C_3D Pose Based Feedback for Physical Exercises.pdf"
+      ],
+      "sha256": "b2cfb11776a3992c8f06284d3224e27845fd3c5ac1e284b55e152252822299ad",
+      "pages": 17,
+      "bytes": 9958221,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "3D Pose Based Feedback",
+          "task_specific_training": "yes",
+          "classification_evidence": "用双分支 GCN 学习动作错误类别及纠正措施，并非用手写角度规则直接输出结果。",
+          "scope_caveat": "反馈包括错误类型与姿态纠正，不等同于开放式 LLM 教练段落。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "zhang2024narrative",
+      "title": "Narrative Action Evaluation with Prompt-Guided Multimodal Interaction",
+      "year": 2024,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2024-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\zijie\\CVPR_2024_Narrative Action Evaluation with Prompt-Guided Multimodal Interaction.pdf",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Narrative_Action_Evaluation_with_Prompt-Guided_Multimodal_Interaction_CVPR_2024_paper.html"
+      ],
+      "notes": "CVF official proceedings: pp. 18430-18439.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2024_CVPR_A_Narrative Action Evaluation with Prompt-Guided Multimodal Interaction.pdf"
+      ],
+      "sha256": "750646e4d01c7344b925deeb8d3c573ea2a20d785d1dd81ee825d169e87d17c9",
+      "pages": 10,
+      "bytes": 986793,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "NAE",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练可学习提示、多模态交互和文本匹配/生成，输出专业动作评价。",
+          "scope_caveat": "叙述性评价可以描述优缺点，但不能把所有输出都称为可执行训练建议。"
+        }
+      ],
+      "pdf_version": "arXiv:2404.14471v2"
+    },
+    {
+      "paper_id": "wang2024cprcoach",
+      "title": "CPR-Coach: Recognizing Composite Error Actions based on Single-class Training",
+      "year": 2024,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2024-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.html"
+      ],
+      "notes": "CVF official proceedings: pp. 18782-18792.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2024_CVPR_A_CPR-Coach - Recognizing Composite Error Actions based on Single-class Training.pdf"
+      ],
+      "sha256": "fc41c8bc8ed8c65e8de33159a696f89559db13bc7def1ec8d0c05a1f32d59760",
+      "pages": 11,
+      "bytes": 4081552,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "ImagineNet (CPR-Coach)",
+          "task_specific_training": "yes",
+          "classification_evidence": "在单错误训练数据上训练 ImagineNet，识别测试中的复合错误；输出细粒度错误类别。",
+          "scope_caveat": "属于具体诊断类，不是自由文本训练反馈生成。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "okamoto2024hierarchical",
+      "title": "Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment",
+      "year": 2024,
+      "venue": "CVPRW-CVsports",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, CVsports",
+      "ccf_level": "非CCF",
+      "ccf_note": "Workshop不继承CVPR主会等级，依据CCF第七版发布说明",
+      "doi": "",
+      "publication_date": "2024-06",
+      "publication_status": "published_workshop",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2403.13798",
+      "reused_from": "",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2024W/CVsports/html/Okamoto_Hierarchical_NeuroSymbolic_Approach_for_Comprehensive_and_Explainable_Action_Quality_Assessment_CVPRW_2024_paper.html"
+      ],
+      "notes": "CVF official proceedings: pp. 3204-3213. Workshop; must not inherit CVPR main-conference rank.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2024_CVPRW-CVsports_非CCF_Hierarchical NeuroSymbolic Approach for Comprehensive and Explainable Action Quality Assessment.pdf"
+      ],
+      "sha256": "d75c07580417c00a066c044de64acab6b856f0115fc759ffd9c548a6b525cc39",
+      "pages": 10,
+      "bytes": 7594159,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "NS-AQA",
+          "task_specific_training": "yes_task_parser",
+          "classification_evidence": "质量分析及动作/阶段识别由规则微程序完成，但作者另外标注并训练跳台和水花等检测器；整套系统存在领域专用训练。",
+          "scope_caveat": "如果只讨论已经取得符号后的规则分析器，该组件可称训练自由；四宫格按整套部署系统归入 Q3。不能误写成训练阶段分割网络。"
+        }
+      ],
+      "pdf_version": "arXiv:2403.13798v2"
+    },
+    {
+      "paper_id": "panchal2024qevd",
+      "title": "What to Say and When to Say it: Live Fitness Coaching as a Testbed for Situated Interaction",
+      "year": 2024,
+      "venue": "NeurIPS",
+      "venue_full": "Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track",
+      "ccf_level": "A",
+      "ccf_note": "NeurIPS正式Datasets and Benchmarks论文集，非Workshop；第七版 PDF 第57页",
+      "doi": "10.52202/079017-2415",
+      "publication_date": "2024",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\Qualitative Feedback\\NeurIPS_2024_QEVD_what-to-say-and-when-to-say-it-live-fitness-coaching-as-a-testbed-for-situated-interaction-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "source_urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8aa695b5d6bf9e958d4e56b22c9b859d-Abstract-Datasets_and_Benchmarks_Track.html"
+      ],
+      "notes": "NeurIPS 2024 Datasets and Benchmarks正式论文集，非Workshop；复用本地公开会议PDF。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2024_NeurIPS_A_What to Say and When to Say it - Live Fitness Coaching as a Testbed for Situated Interaction.pdf"
+      ],
+      "sha256": "8019390ebd854c6d6e1c72714fdde3427e1e7a72873897a0234469a63ae8dd0e",
+      "pages": 30,
+      "bytes": 15419598,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "Stream-VLM (QEVD)",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练健身视觉网络、跨注意力适配器和语言 LoRA，并学习何时输出反馈。",
+          "scope_caveat": "这里归类该文训练后的 Stream-VLM；同文的现成 VLM 零样本基线可归 Q4。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "ashutosh2025expertaf",
+      "title": "ExpertAF: Expert Actionable Feedback from Video",
+      "year": 2025,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2025-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2025\\CVPR_ExpertAF_ Expert Actionable Feedback from Video.pdf",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Ashutosh_ExpertAF_Expert_Actionable_Feedback_from_Video_CVPR_2025_paper.html",
+        "https://vision.cs.utexas.edu/projects/ExpertAF/"
+      ],
+      "notes": "CVF official proceedings: pp. 13582-13594. Formal year 2025, preprint first posted 2024.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2025_CVPR_A_ExpertAF - Expert Actionable Feedback from Video.pdf"
+      ],
+      "sha256": "cf0af650338c144587b2147b95007535684c74908d1499a87c87f67266954b56",
+      "pages": 18,
+      "bytes": 10277404,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "ExpertAF",
+          "task_specific_training": "yes",
+          "classification_evidence": "用视频/姿态及处理后的专家评论、学习者-专家配对训练反馈生成与纠正模块。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2408.00672v3"
+    },
+    {
+      "paper_id": "ashutosh2025learninga",
+      "title": "Learning Skill-Attributes for Transferable Assessment in Video",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "venue_full": "Advances in Neural Information Processing Systems 38 (NeurIPS 2025), Main Conference Track",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "10.52202/085713-5359",
+      "publication_date": "2025",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2025\\NeurIPS_Learning Skill-Attributes for Transferable Assessment in Video.pdf",
+      "source_urls": [
+        "https://proceedings.nips.cc/paper_files/paper/2025/hash/eafca59fcbabb555fdb5373e2f34385e-Abstract-Conference.html"
+      ],
+      "notes": "Official NeurIPS proceedings and PDF confirm 39th NeurIPS 2025.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2025_NeurIPS_A_Learning Skill-Attributes for Transferable Assessment in Video.pdf"
+      ],
+      "sha256": "dfcdd69599ea06250ce6b6352d6f5ba11fc6bad0439d1fad63b0e47bbc033b1b",
+      "pages": 28,
+      "bytes": 9884375,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "CrossTrainer",
+          "task_specific_training": "yes",
+          "classification_evidence": "发现共享技能属性后训练多模态语言模型，生成反馈和熟练度标签；跨运动测试仍使用训练后的模型。",
+          "scope_caveat": "未见运动的迁移/zero-shot 不等同于没有任务专用训练。"
+        }
+      ],
+      "pdf_version": "arXiv:2511.13993v1"
+    },
+    {
+      "paper_id": "li2026techcoach",
+      "title": "TechCoach: Towards Technical-Point-Aware Descriptive Action Coaching",
+      "year": 2026,
+      "venue": "AAAI",
+      "venue_full": "Proceedings of the AAAI Conference on Artificial Intelligence 40(8):6699-6707",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "10.1609/aaai.v40i8.37601",
+      "publication_date": "2026-03-14",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2026\\AAAI_TechCoach_ Towards Technical-Point-Aware Descriptive Action Coaching.pdf",
+      "source_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/37601",
+        "https://arxiv.org/abs/2411.17130"
+      ],
+      "notes": "正式AAAI 2026，2026-03-14发表；首次arXiv为2024。复用本地已核对标题的21页公开版本。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_AAAI_A_TechCoach - Towards Technical-Point-Aware Descriptive Action Coaching.pdf"
+      ],
+      "sha256": "09a622498292ffacb01adda0193ca6c3dbbb09a0051bc272e9878a3fb4e83d73",
+      "pages": 21,
+      "bytes": 12068982,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "TechCoach",
+          "task_specific_training": "yes",
+          "classification_evidence": "在技术点级评论监督下学习质量表征，统一输出整体评论和分数。",
+          "scope_caveat": "首次 arXiv 在 2024 年，正式发表为 AAAI 2026，不能仅按首次预印本年份写成正式 2024 论文。"
+        }
+      ],
+      "pdf_version": "arXiv:2411.17130v2"
+    },
+    {
+      "paper_id": "bianchi2026profvlm",
+      "title": "ProfVLM: A lightweight video-language model for multi-view proficiency estimation",
+      "year": 2026,
+      "venue": "CVIU",
+      "venue_full": "Computer Vision and Image Understanding 268:104749",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类期刊；第七版 PDF 第52页",
+      "doi": "10.1016/j.cviu.2026.104749",
+      "publication_date": "2026-05",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2509.26278v4",
+      "reused_from": "",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1077314226001165",
+        "https://arxiv.org/abs/2509.26278",
+        "https://iris.unitn.it/retrieve/b4982daa-1416-4c36-bfaf-e7d4a6dc4919/CVIU_2026.pdf"
+      ],
+      "notes": "正式CVIU 268 (2026):104749；作者公开arXiv v4，首次预印本2025，正式发表年份2026。机构仓储端点403后从arXiv合法取得。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_CVIU_B_ProfVLM - A lightweight video-language model for multi-view proficiency estimation.pdf"
+      ],
+      "sha256": "4cec2f5a43e55fe1cd28a464fa854bbc36e0aa98097b0c1ea739dc924dad94df",
+      "pages": 35,
+      "bytes": 4153511,
+      "status": "downloaded",
+      "attempts": [
+        {
+          "url": "https://iris.unitn.it/retrieve/b4982daa-1416-4c36-bfaf-e7d4a6dc4919/CVIU_2026.pdf",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://iris.unitn.it/retrieve/b4982daa-1416-4c36-bfaf-e7d4a6dc4919/CVIU_2026.pdf",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "ProfVLM",
+          "task_specific_training": "yes",
+          "classification_evidence": "冻结 TimeSformer 不代表冻结全模型；训练 AttentiveGatedProjector 并对语言模型进行 LoRA 反馈微调。",
+          "scope_caveat": ""
+        }
+      ],
+      "pdf_version": "arXiv:2509.26278v4"
+    },
+    {
+      "paper_id": "qi2025explainable",
+      "title": "Explainable Action Form Assessment by Exploiting Multimodal Chain-of-Thoughts Reasoning",
+      "year": 2026,
+      "venue": "TIP",
+      "venue_full": "IEEE Transactions on Image Processing 35:6371-6384",
+      "ccf_level": "A",
+      "ccf_note": "计算机图形学与多媒体 A 类期刊；第七版 PDF 第44页",
+      "doi": "10.1109/TIP.2026.3700882",
+      "publication_date": "2026",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2025\\arXiv_Explainable Action Form Assessment by Exploiting Multimodal Chain-Of-Thoughts Reasoning.pdf",
+      "source_urls": [
+        "https://doi.org/10.1109/TIP.2026.3700882",
+        "https://pubmed.ncbi.nlm.nih.gov/42275335/",
+        "https://arxiv.org/abs/2512.15153",
+        "https://github.com/MICLAB-BUPT/EFA"
+      ],
+      "notes": "原表发表状态已更新：IEEE TIP 35 (2026):6371–6384，DOI 10.1109/TIP.2026.3700882。归档作者公开预印本；首次arXiv为2025。DOI解析到IEEE document/11559220，IEEE内容页读取受限；卷页与DOI由PubMed出版元数据及作者来源核对。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_TIP_A_Explainable Action Form Assessment by Exploiting Multimodal Chain-of-Thoughts Reasoning.pdf"
+      ],
+      "sha256": "593393dca758804e341606066e010099d82cc88ca2fb377ddfe8fa8bf4b09d04",
+      "pages": 14,
+      "bytes": 3669953,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "EFA / CoT-AFA",
+          "task_specific_training": "yes",
+          "classification_evidence": "训练双流 Explainable Fitness Assessor，融合步骤语义与视觉信息，联合规范性判断及解释生成。",
+          "scope_caveat": "2025-12 首稿、2026-06 修订；截至检索日期未核实正式发表 venue，不沿用未经核实的期刊/会议标记。"
+        }
+      ],
+      "pdf_version": "arXiv:2512.15153v2"
+    },
+    {
+      "paper_id": "ji2026biocoach",
+      "title": "From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching",
+      "year": 2026,
+      "venue": "CVPR",
+      "venue_full": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "ccf_level": "A",
+      "ccf_note": "人工智能 A 类会议；第七版 PDF 第57页",
+      "doi": "",
+      "publication_date": "2026-06",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\2026\\CVPR_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf",
+      "source_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.html"
+      ],
+      "notes": "CVF official proceedings confirms formal CVPR 2026, pp. 23506-23515.",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_CVPR_A_From 3D Pose to Prose - Biomechanics-Grounded Vision-Language Coaching.pdf"
+      ],
+      "sha256": "4620fde545a108dcceb4621464813fcc1caebc0a10fa3d167d5d1904a09cbbd0",
+      "pages": 10,
+      "bytes": 1201515,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "BioCoach",
+          "task_specific_training": "yes",
+          "classification_evidence": "选择动作相关自由度，构造个体化三维运动学/阶段上下文，并训练跨注意力反馈模块；骨干冻结但新增模块学习。",
+          "scope_caveat": "正式 CVPR 2026 论文，不能仅凭 arXiv 页面将其标为未发表；与结构化人体证据生成反馈的路线直接相关。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "rai2026learning",
+      "title": "Learning Consistent Temporal Grounding Between Related Tasks in Sports Coaching",
+      "year": 2026,
+      "venue": "ECCV",
+      "venue_full": "Computer Vision - ECCV 2026, Proceedings Part LXIII, Lecture Notes in Computer Science 17063:373-390",
+      "ccf_level": "B",
+      "ccf_note": "人工智能 B 类会议；第七版 PDF 第58页",
+      "doi": "10.1007/978-3-032-37211-6_21",
+      "publication_date": "2026-09-11",
+      "publication_status": "published",
+      "quadrants": [
+        "Q3"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2603.18453",
+      "reused_from": "",
+      "source_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-032-37211-6_21",
+        "https://arxiv.org/abs/2603.18453",
+        "https://people.cs.pitt.edu/~kovashka/publications.htm"
+      ],
+      "notes": "原表发表状态已更新：ECCV 2026正式Springer章节，2026-09-11在线，DOI 10.1007/978-3-032-37211-6_21；归档作者公开arXiv本。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_ECCV_B_Learning Consistent Temporal Grounding Between Related Tasks in Sports Coaching.pdf"
+      ],
+      "sha256": "0a352a3c608285959195de040598a1af354d6bcdb0b6888f4d004699e8ed79e2",
+      "pages": 24,
+      "bytes": 6435885,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "main",
+          "short_name": "Consistent Temporal Grounding",
+          "task_specific_training": "yes",
+          "classification_evidence": "以生成和验证任务的视觉注意力一致性为额外训练目标，训练后在 ExpertAF 等运动指导任务评估。",
+          "scope_caveat": "作者主页称 ECCV 2026 待刊，未获得正式 proceedings 页面；无需额外帧级标注不等于无需训练。"
+        }
+      ],
+      "pdf_version": "arXiv:2603.18453v1"
+    },
+    {
+      "paper_id": "dong2026botfeedback",
+      "title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2610.06972v1",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "doi": "10.48550/arXiv.2610.06972",
+      "publication_date": "2026-10-03",
+      "publication_status": "preprint",
+      "quadrants": [
+        "Q3",
+        "Q4"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://arxiv.org/pdf/2610.06972",
+      "reused_from": "",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.06972"
+      ],
+      "notes": "arXiv预印本，2026-10-03首稿；Q3为可选微调配置，Q4为零样本主配置，跨目录各存一份。",
+      "paths": [
+        "Q3_有任务专用训练_诊断反馈/2026_arXiv_未评级_BoT-Feedback - Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback.pdf",
+        "Q4_无任务专用训练_诊断反馈/2026_arXiv_未评级_BoT-Feedback - Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback.pdf"
+      ],
+      "sha256": "49e738c2743809788621ab0dfa4802e49b00ba1756090cba4028c22a4bef685d",
+      "pages": 9,
+      "bytes": 8095748,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q3",
+          "variant": "fine_tuned_variant",
+          "short_name": "BoT-Feedback (fine-tuned variant)",
+          "task_specific_training": "yes_optional_variant",
+          "classification_evidence": "正文说明只监督最终反馈，并称补充材料包含微调实验；按这个可选配置归入 Q3，而非覆盖零样本主实验。",
+          "scope_caveat": "主结果显式为零样本；微调配置细节未逐项核验，正文训练措辞与主实验需分开解读。"
+        },
+        {
+          "quadrant": "Q4",
+          "variant": "zero_shot_main",
+          "short_name": "BoT-Feedback (zero-shot)",
+          "task_specific_training": "no",
+          "classification_evidence": "BDP 提取结构化人体描述、RL-DTW 对齐，分阶段识别动作/关注部位/比较证据/生成反馈；主结果明确为 zero-shot 配置。",
+          "scope_caveat": "2026-10-03 首稿，未核实正式发表；同文有可选微调设置，不能给整篇无条件 training-free 标签。RL-DTW 是 Robust Local DTW，不是强化学习。"
+        }
+      ],
+      "pdf_version": "arXiv:2610.06972v1"
+    },
+    {
+      "paper_id": "agentcoach2026",
+      "title": "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+      "year": 2026,
+      "venue": "CHI",
+      "venue_full": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), 21 pages",
+      "ccf_level": "A",
+      "ccf_note": "人机交互与普适计算 A 类会议；第七版 PDF 第64页",
+      "doi": "10.1145/3772318.3791652",
+      "publication_date": "2026-04-13",
+      "publication_status": "published",
+      "quadrants": [
+        "Q4"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf",
+      "reused_from": "",
+      "source_urls": [
+        "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf",
+        "https://doi.org/10.1145/3772318.3791652",
+        "https://programs.sigchi.org/chi/2026/authors/218553"
+      ],
+      "notes": "作者公开PDF可完整访问（21页）；首页明确CHI ’26 Barcelona、2026版权、CC BY 4.0、DOI及完整ACM Reference Format，会议日期2026-04-13至17。SIGCHI官方program亦列出该正式paper。ACM页面浏览工具返回403，可使用作者公开同一正式版本PDF。2026-04-13在线日期另由ACM官方页面的cited-by元数据核实。",
+      "paths": [
+        "Q4_无任务专用训练_诊断反馈/2026_CHI_A_AgentCoach - LLM-Based Adaptive Coaching Feedback for Motor Skill Learning.pdf"
+      ],
+      "sha256": "82462fd7d65e835ed68698d4b2b2aae209acdcbb870a418b5b55f103049d1704",
+      "pages": 21,
+      "bytes": 4598211,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q4",
+          "variant": "main",
+          "short_name": "AgentCoach",
+          "task_specific_training": "no",
+          "classification_evidence": "预训练 MediaPipe 和 Gemini 提取参考检查点、构造参数判定并生成历史相关反馈；使用提示示例，不做任务微调。",
+          "scope_caveat": "training-free 并非无需人工先验：仍有检查点整理、示例、验证与参考视频。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "xing2025llmfms",
+      "title": "LLM-FMS: A fine-grained dataset for functional movement screen action quality assessment",
+      "year": 2025,
+      "venue": "PLOS-ONE",
+      "venue_full": "PLOS ONE 20(3):e0313707",
+      "ccf_level": "非CCF",
+      "ccf_note": "PLOS ONE未列入当前第七版目录",
+      "doi": "10.1371/journal.pone.0313707",
+      "publication_date": "2025-03-11",
+      "publication_status": "published",
+      "quadrants": [
+        "Q4"
+      ],
+      "source_kind": "downloaded",
+      "download_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0313707&type=printable",
+      "reused_from": "",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313707",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896072/"
+      ],
+      "notes": "PLOS出版社页面与官方printable PDF第一页均核实标题、作者、DOI、卷期和2025-03-11发表日期；PDF 16页，CC BY开放获取。出版社canonical title将functional movement screen写为小写，采用该正式标题。",
+      "paths": [
+        "Q4_无任务专用训练_诊断反馈/2025_PLOS-ONE_非CCF_LLM-FMS - A fine-grained dataset for functional movement screen action quality assessment.pdf"
+      ],
+      "sha256": "00b17f2472ccdf1c41305f06f7d5a7df615b01cef4d45d7922475590965c99f1",
+      "pages": 16,
+      "bytes": 1390545,
+      "status": "downloaded",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q4",
+          "variant": "main",
+          "short_name": "LLM-FMS",
+          "task_specific_training": "no",
+          "classification_evidence": "姿态估计后的角度/位置指标与专家评分规则进入提示，LLM 输出评分及反馈；所述流程没有拟合质量回归器。",
+          "scope_caveat": "以方法描述判断其质量评估模块无需训练；依赖专家规则与评测标注。因为有具体解释/反馈，不只放 Q1。"
+        }
+      ],
+      "pdf_version": "已核对标题的本地/公开版本"
+    },
+    {
+      "paper_id": "zheng2026fitaqa",
+      "title": "FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "venue_full": "arXiv:2608.08736v2",
+      "ccf_level": "未评级",
+      "ccf_note": "预印本，无已核实正式发表venue，暂不分配CCF等级",
+      "doi": "10.48550/arXiv.2608.08736",
+      "publication_date": "2026-08-09",
+      "publication_status": "preprint",
+      "quadrants": [
+        "Q4"
+      ],
+      "source_kind": "reused_local",
+      "download_url": "",
+      "reused_from": "D:\\AQA-papers\\zijie\\arxiv_2026_FitAQA：A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models.pdf",
+      "source_urls": [
+        "https://arxiv.org/abs/2608.08736"
+      ],
+      "notes": "arXiv预印本，2026-08-09首稿；复用本地已有公开版本，并非声明已更新到官网最新修订版。",
+      "paths": [
+        "Q4_无任务专用训练_诊断反馈/2026_arXiv_未评级_FitAQA - A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models.pdf"
+      ],
+      "sha256": "efd6b9739b6d1159da89ef121d0c9775e61e3906fdadc0c6f3bbf56324b9fdb3",
+      "pages": 23,
+      "bytes": 3931816,
+      "status": "reused",
+      "attempts": [],
+      "configurations": [
+        {
+          "quadrant": "Q4",
+          "variant": "main",
+          "short_name": "FitAQA (off-the-shelf judgement)",
+          "task_specific_training": "no_benchmark_adaptation",
+          "classification_evidence": "主评测直接调用现成模型，检查感知、是否存在指定形式错误及时间区间；不是学习新的反馈生成器。",
+          "scope_caveat": "按无 FitAQA 专项训练的通用 MLLM 判断配置归类；包含另外预训练的专用时序模型。属于诊断 benchmark，不是自由文本训练指导方法。"
+        }
+      ],
+      "pdf_version": "arXiv:2608.08736v1"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "paper_id": "fu2025qaqa",
+    "title": "Skeleton-Based Action Quality Assessment with Anomaly-Aware DTW Optimization for Intelligent Sports Education",
+    "year": 2025,
+    "venue": "Sensors",
+    "venue_full": "Sensors 25(23):7160",
+    "publication_status": "published",
+    "publication_date": "2025-11-24",
+    "doi": "10.3390/s25237160",
+    "pdf_urls": [
+      "https://www.mdpi.com/1424-8220/25/23/7160/pdf",
+      "https://mdpi-res.com/d_attachment/sensors/sensors-25-07160/article_deploy/sensors-25-07160.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/pdf/sensors-25-07160.pdf"
+    ],
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693942/",
+      "https://www.mdpi.com/1424-8220/25/23/7160",
+      "https://github.com/waHAHJIAHAO/QAQA"
+    ],
+    "notes": "PMC全文首页核实标题、年份、卷期、DOI与2025-11-24发表日期，CC BY开放获取。MDPI浏览工具曾返回429；PDF链接是官方标准下载地址，需下载端实际验证。 主代理随后已通过MDPI官方静态CDN成功下载，PDF20页。"
+  },
+  {
+    "paper_id": "freitas2026vlm",
+    "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+    "year": 2026,
+    "venue": "CVPRW-SAUAFG",
+    "venue_full": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), SAUAFG workshop",
+    "publication_status": "published_workshop",
+    "publication_date": "2026",
+    "doi": null,
+    "pdf_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+      "https://arxiv.org/pdf/2604.08294"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/SAUAFG/papers/Monte_e_Freitas_Can_Vision_Language_Models_Judge_Action_Quality_An_Empirical_Evaluation_CVPRW_2026_paper.pdf",
+      "https://sauafg-workshop.github.io/",
+      "https://web.ist.utl.pt/rmch/research/publications",
+      "https://arxiv.org/abs/2604.08294"
+    ],
+    "notes": "正式CVF PDF的索引首页明确CVPR Workshop accepted version及页码8874，workshop官网和作者主页均证实SAUAFG/CVPR 2026。arXiv初稿2026-04-09，DOI 10.48550/arXiv.2604.08294仅为预印本DOI，未核到IEEE正式DOI，故doi留空。现有本地PDF已核对第一页标题及作者，文件位于zijie目录；需主代理核对其版本（水印/元数据）后复用。同篇跨Q1和Q4，分类不变。"
+  },
+  {
+    "paper_id": "openreview_med_acdtw",
+    "title": "Universal Physical Education: Training-Free Action Quality Assessment Based on Dynamic Time Warping",
+    "year": 2026,
+    "venue": "OpenReview-submission",
+    "venue_full": "OpenReview manuscript submitted to ICLR 2026; final decision unverified",
+    "publication_status": "submission_decision_unverified",
+    "publication_date": null,
+    "doi": null,
+    "pdf_urls": [
+      "https://openreview.net/pdf?id=SB4LrFt5Zu"
+    ],
+    "source_urls": [
+      "https://openreview.net/pdf?id=SB4LrFt5Zu",
+      "https://openreview.net/forum?id=SB4LrFt5Zu",
+      "https://openreview.net/pdf/061d45c5db0c11ad5dd49cd9a1afa6482d4a9aed.pdf",
+      "https://arxiv.org/abs/2410.14161"
+    ],
+    "notes": "搜索索引仍可见官方PDF首页标题、Anonymous authors、Under review as a conference paper at ICLR 2026和MED-ACDTW摘要。2026为原清单中的投稿周期标签；首次投稿的日历年份/日期与最终决定均未核实，不能写成ICLR正式发表。论坛返回浏览器验证；标准公开API https://api2.openreview.net/notes?id=SB4LrFt5Zu 返回HTTP403；索引中的hash PDF无法直接获取。未绕过访问控制。下载若仍失败，应列入未获取项，不以相近标题论文替代。 另有高度相关旧稿 Unlabeled Action Quality Assessment Based on Multi-dimensional Adaptive Constrained Dynamic Time Warping (arXiv:2410.14161，v1 2024-10-18，v2 2024-10-27)，作者Renguang Chen等，MED-ACDTW/BGym和Table4、Table5各数值与OpenReview索引一致；本地2024目录已存28页v1。arXiv当前仍为旧标题，未显式确认两稿版本关系，因此仅作相关可读旧稿链接，不将其当作目标投稿PDF成功下载，亦不以新标题重命名旧稿。"
+  },
+  {
+    "paper_id": "hou2025interpretable",
+    "title": "Interpretable two-stage action quality assessment via 3D human pose estimation and dynamic feature alignment",
+    "year": 2025,
+    "venue": "The Visual Computer",
+    "venue_full": "The Visual Computer 41:11463–11478",
+    "publication_status": "published",
+    "publication_date": "2025-07-17",
+    "doi": "10.1007/s00371-025-04101-6",
+    "pdf_urls": [],
+    "source_urls": [
+      "https://link.springer.com/article/10.1007/s00371-025-04101-6"
+    ],
+    "notes": "出版社与本地PDF首页均核实完整标题、The Visual Computer (2025) 41:11463–11478、DOI、2025-07-17在线发表；出版社issue date为October 2025。本地PDF 16页，现成路径 D:\\AQA-papers\\2025\\TVC_Interpretable Two-Stage Action Quality Assessment Via 3D Human Pose Estimation and Dynamic Feature Alignment.pdf，必须复用不重复下载。出版社版权非OA，未找到公开合法PDF下载源，但用户已有全文。仅修正大小写为出版社canonical title，原分类条件限制不变。"
+  },
+  {
+    "paper_id": "velesaca2026diving",
+    "title": "Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment",
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_full": "arXiv:2609.19354v1",
+    "publication_status": "preprint",
+    "publication_date": "2026-09-16",
+    "doi": "10.48550/arXiv.2609.19354",
+    "pdf_urls": [
+      "https://arxiv.org/pdf/2609.19354"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2609.19354"
+    ],
+    "notes": "arXiv官方页面核实标题、v1初稿时间2026-09-16；未声明正式期刊/会议。DOI是arXiv-issued DOI，页面标注pending registration，不能作为正式发表证明。同篇跨Q1直接VLM基线及Q2 ensemble regression，原分类不变。"
+  },
+  {
+    "paper_id": "agentcoach2026",
+    "title": "AgentCoach: LLM-Based Adaptive Coaching Feedback for Motor Skill Learning",
+    "year": 2026,
+    "venue": "CHI",
+    "venue_full": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), 21 pages",
+    "publication_status": "published",
+    "publication_date": "2026-04-13",
+    "doi": "10.1145/3772318.3791652",
+    "pdf_urls": [
+      "https://dl.acm.org/doi/pdf/10.1145/3772318.3791652",
+      "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf"
+    ],
+    "source_urls": [
+      "https://jiakunyu.github.io/assets/pdf/AgentCoach.pdf",
+      "https://doi.org/10.1145/3772318.3791652",
+      "https://programs.sigchi.org/chi/2026/authors/218553"
+    ],
+    "notes": "作者公开PDF可完整访问（21页）；首页明确CHI ’26 Barcelona、2026版权、CC BY 4.0、DOI及完整ACM Reference Format，会议日期2026-04-13至17。SIGCHI官方program亦列出该正式paper。ACM页面浏览工具返回403，可使用作者公开同一正式版本PDF。2026-04-13在线日期另由ACM官方页面的cited-by元数据核实。"
+  },
+  {
+    "paper_id": "xing2025llmfms",
+    "title": "LLM-FMS: A fine-grained dataset for functional movement screen action quality assessment",
+    "year": 2025,
+    "venue": "PLOS ONE",
+    "venue_full": "PLOS ONE 20(3):e0313707",
+    "publication_status": "published",
+    "publication_date": "2025-03-11",
+    "doi": "10.1371/journal.pone.0313707",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0313707&type=printable"
+    ],
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313707",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896072/"
+    ],
+    "notes": "PLOS出版社页面与官方printable PDF第一页均核实标题、作者、DOI、卷期和2025-03-11发表日期；PDF 16页，CC BY开放获取。出版社canonical title将functional movement screen写为小写，采用该正式标题。"
+  },
+  {
+    "paper_id": "dong2026botfeedback",
+    "title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback",
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_full": "arXiv:2610.06972v1",
+    "publication_status": "preprint",
+    "publication_date": "2026-10-03",
+    "doi": "10.48550/arXiv.2610.06972",
+    "pdf_urls": [
+      "https://arxiv.org/pdf/2610.06972"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2610.06972"
+    ],
+    "notes": "arXiv官方页核实标题、v1提交2026-10-03，未声明正式会议/期刊；arXiv-issued DOI页面标为pending registration，不能作为正式发表证明。同篇Q3可选微调和Q4零样本主配置，原分类不变。"
+  },
+  {
+    "paper_id": "zheng2026fitaqa",
+    "title": "FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_full": "arXiv:2608.08736v2",
+    "publication_status": "preprint",
+    "publication_date": "2026-08-09",
+    "doi": "10.48550/arXiv.2608.08736",
+    "pdf_urls": [
+      "https://arxiv.org/pdf/2608.08736"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2608.08736"
+    ],
+    "notes": "arXiv官方页核实初稿2026-08-09，当前v2为2026-09-17；无正式venue声明。已有本地PDF标题与作者核实匹配（zijie目录），主代理可核对版本后复用；首稿年份仍为2026。去掉源CSV标题中的BibTeX花括号，不改变内容。"
+  }
+]

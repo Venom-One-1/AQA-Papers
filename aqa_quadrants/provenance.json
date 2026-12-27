@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-10-13",
+  "scope_years": [
+    2022,
+    2026
+  ],
+  "awesome_entries_total": 158,
+  "awesome_candidates_2022_2026": 125,
+  "awesome_candidates_by_listed_year": {
+    "2022": 14,
+    "2023": 18,
+    "2024": 32,
+    "2025": 32,
+    "2026": 29
+  },
+  "classified_configurations": 38,
+  "distinct_classified_papers": 35,
+  "classified_configurations_by_quadrant": {
+    "Q1": 5,
+    "Q2": 15,
+    "Q3": 13,
+    "Q4": 5
+  },
+  "conditional_or_medium_confidence_configurations": 3,
+  "awesome_snapshot_sha256": "5c39919bb07251bf51a9356a8218cb772e83b5e6581e49ab600185aa12142ed1",
+  "not_exhaustive": true
+}
